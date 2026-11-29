@@ -56,7 +56,7 @@ Both indexes start small and expand naturally.
 | GCD | 5 | [View](#gcd) |
 | Geometry | 8 | [View](#geometry) |
 | Graph | 17 | [View](#graph) |
-| Graph Theory | 1 | [View](#graph-theory) |
+| Graph Theory | 2 | [View](#graph-theory) |
 | Greedy | 57 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
@@ -95,7 +95,7 @@ Both indexes start small and expand naturally.
 | Tree | 13 | [View](#tree) |
 | Two Pointers | 15 | [View](#two-pointers) |
 | Union Find | 4 | [View](#union-find) |
-| Union-Find | 5 | [View](#union-find) |
+| Union-Find | 6 | [View](#union-find) |
 | XOR | 5 | [View](#xor) |
 | Zero-Sum Game | 1 | [View](#zero-sum-game) |
 
@@ -248,6 +248,7 @@ Both indexes start small and expand naturally.
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | Medium | Linked List | [View](./2058.%20Find%20the%20Minimum%20and%20Maximum%20Number%20of%20Nodes%20Between%20Critical%20Points/) |
 | 2069 | Walking Robot Simulation II | Medium | Design / Simulation / Math | [View](./2069.%20Walking%20Robot%20Simulation%20II/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | String / Matrix / Simulation | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
+| 2076 | Process Restricted Friend Requests | Hard | Union-Find / Graph Theory | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | Array | [View](./2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/) |
 | 2089 | Find Target Indices After Sorting Array | Easy | Array / Binary Search / Sorting | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | Array / Greedy | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
@@ -1045,6 +1046,7 @@ Both indexes start small and expand naturally.
 ### Graph Theory
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
+| 2076 | Process Restricted Friend Requests | Hard | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
 
 
@@ -1783,6 +1785,7 @@ Both indexes start small and expand naturally.
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1267 | Count Servers that Communicate | Medium | [View](./1267.%20Count%20Servers%20that%20Communicate/) |
 | 1569 | Number of Ways to Reorder Array to Get Same BST | Hard | [View](./1569.%20Number%20of%20Ways%20to%20Reorder%20Array%20to%20Get%20Same%20BST/) |
+| 2076 | Process Restricted Friend Requests | Hard | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
 | 2948 | Make Lexicographically Smallest Array by Swapping Elements | Medium | [View](./2948.%20Make%20Lexicographically%20Smallest%20Array%20by%20Swapping%20Elements/) |
 | 3619 | Count Islands With Total Value Divisible by K | Medium | [View](./3619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K/) |
 
