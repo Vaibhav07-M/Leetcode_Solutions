@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 181 | [View](#array) |
+| Array | 182 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 20 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -47,7 +47,7 @@ Both indexes start small and expand naturally.
 | Counting | 15 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
 | DFS | 17 | [View](#dfs) |
-| Design | 3 | [View](#design) |
+| Design | 4 | [View](#design) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
 | Dynamic Programming | 60 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
@@ -61,7 +61,7 @@ Both indexes start small and expand naturally.
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 48 | [View](#hash-table) |
+| Hash Table | 49 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Line Sweep | 1 | [View](#line-sweep) |
@@ -178,6 +178,7 @@ Both indexes start small and expand naturally.
 | 1351 | Count Negative Numbers in a Sorted Matrix | Easy | Binary Search / Matrix | [View](./1351.%20Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix/) |
 | 1352 | Product of the Last K Numbers | Medium | Array / Math / Design / Data Stream / Prefix Sum | [View](./1352.%20Product%20of%20the%20Last%20K%20Numbers/) |
 | 1356 | Sort Integers by The Number of 1 Bits | Easy | Array / Bit Manipulation / Sorting / Counting | [View](./1356.%20Sort%20Integers%20by%20The%20Number%20of%201%20Bits/) |
+| 1357 | Apply Discount Every n Orders | Medium | Array / Hash Table / Design | [View](./1357.%20Apply%20Discount%20Every%20n%20Orders/) |
 | 1358 | Number of Substrings Containing All Three Characters | Medium | String / Sliding Window / Two Pointers | [View](./1358.%20Number%20of%20Substrings%20Containing%20All%20Three%20Characters/) |
 | 1382 | Balance a Binary Search Tree | Medium | Tree / DFS / Binary Search Tree / Binary Tree / Greedy / Divide and Conquer | [View](./1382.%20Balance%20a%20Binary%20Search%20Tree/) |
 | 1385 | Find the Distance Value Between Two Arrays | Easy | Array / Two Pointers / Binary Search / Sorting | [View](./1385.%20Find%20the%20Distance%20Value%20Between%20Two%20Arrays/) |
@@ -557,6 +558,7 @@ Both indexes start small and expand naturally.
 | 1351 | Count Negative Numbers in a Sorted Matrix | Easy | [View](./1351.%20Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix/) |
 | 1352 | Product of the Last K Numbers | Medium | [View](./1352.%20Product%20of%20the%20Last%20K%20Numbers/) |
 | 1356 | Sort Integers by The Number of 1 Bits | Easy | [View](./1356.%20Sort%20Integers%20by%20The%20Number%20of%201%20Bits/) |
+| 1357 | Apply Discount Every n Orders | Medium | [View](./1357.%20Apply%20Discount%20Every%20n%20Orders/) |
 | 1385 | Find the Distance Value Between Two Arrays | Easy | [View](./1385.%20Find%20the%20Distance%20Value%20Between%20Two%20Arrays/) |
 | 1386 | Cinema Seat Allocation | Medium | [View](./1386.%20Cinema%20Seat%20Allocation/) |
 | 1390 | Four Divisors | Medium | [View](./1390.%20Four%20Divisors/) |
@@ -894,6 +896,7 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 1352 | Product of the Last K Numbers | Medium | [View](./1352.%20Product%20of%20the%20Last%20K%20Numbers/) |
+| 1357 | Apply Discount Every n Orders | Medium | [View](./1357.%20Apply%20Discount%20Every%20n%20Orders/) |
 | 1622 | Fancy Sequence | Hard | [View](./1622.%20Fancy%20Sequence/) |
 | 2069 | Walking Robot Simulation II | Medium | [View](./2069.%20Walking%20Robot%20Simulation%20II/) |
 
@@ -1138,6 +1141,7 @@ Both indexes start small and expand naturally.
 | 1189 | Maximum Number of Balloons | Easy | [View](./1189.%20Maximum%20Number%20of%20Balloons/) |
 | 1331 | Rank Transform of an Array | Easy | [View](./1331.%20Rank%20Transform%20of%20an%20Array/) |
 | 1345 | Jump Game IV | Hard | [View](./1345.%20Jump%20Game%20IV/) |
+| 1357 | Apply Discount Every n Orders | Medium | [View](./1357.%20Apply%20Discount%20Every%20n%20Orders/) |
 | 1386 | Cinema Seat Allocation | Medium | [View](./1386.%20Cinema%20Seat%20Allocation/) |
 | 1461 | Check If a String Contains All Binary Codes of Size K | Medium | [View](./1461.%20Check%20If%20a%20String%20Contains%20All%20Binary%20Codes%20of%20Size%20K/) |
 | 1477 | Find Two Non-overlapping Sub-arrays Each With Target Sum | Medium | [View](./1477.%20Find%20Two%20Non-overlapping%20Sub-arrays%20Each%20With%20Target%20Sum/) |
