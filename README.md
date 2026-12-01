@@ -37,12 +37,12 @@ Both indexes start small and expand naturally.
 | BFS | 20 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
 | Binary Lifting | 1 | [View](#binary-lifting) |
-| Binary Search | 29 | [View](#binary-search) |
+| Binary Search | 30 | [View](#binary-search) |
 | Binary Search Tree | 2 | [View](#binary-search-tree) |
 | Binary Tree | 9 | [View](#binary-tree) |
 | Bit Manipulation | 23 | [View](#bit-manipulation) |
 | Bracket Sequences | 12 | [View](#bracket-sequences) |
-| Combinatorics | 5 | [View](#combinatorics) |
+| Combinatorics | 6 | [View](#combinatorics) |
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 15 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
@@ -51,12 +51,14 @@ Both indexes start small and expand naturally.
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
 | Dynamic Programming | 60 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
+| Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Fermat's Little Theorem | 1 | [View](#fermats-little-theorem) |
 | Game Theory | 9 | [View](#game-theory) |
 | GCD | 5 | [View](#gcd) |
 | Geometry | 8 | [View](#geometry) |
 | Graph | 17 | [View](#graph) |
 | Graph Theory | 2 | [View](#graph-theory) |
+| Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
 | Greedy | 57 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
@@ -64,16 +66,18 @@ Both indexes start small and expand naturally.
 | Hash Table | 49 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
+| Least Common Multiple | 1 | [View](#least-common-multiple) |
+| Inclusion-Exclusion Principle | 1 | [View](#inclusion-exclusion-principle) |
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
-| Math | 85 | [View](#math) |
+| Math | 86 | [View](#math) |
 | Matrix | 45 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
 | Minimax | 5 | [View](#minimax) |
 | Monotonic Queue | 1 | [View](#monotonic-queue) |
 | Monotonic Stack | 4 | [View](#monotonic-stack) |
-| Number Theory | 7 | [View](#number-theory) |
+| Number Theory | 8 | [View](#number-theory) |
 | Ordered Set | 3 | [View](#ordered-set) |
 | Prefix Sum | 30 | [View](#prefix-sum) |
 | Queue | 1 | [View](#queue) |
@@ -160,6 +164,7 @@ Both indexes start small and expand naturally.
 | 1189 | Maximum Number of Balloons | Easy | String / Hash Table / Counting | [View](./1189.%20Maximum%20Number%20of%20Balloons/) |
 | 1190 | Reverse Substrings Between Each Pair of Parentheses | Medium | String / Stack / Bracket Sequences | [View](./1190.%20Reverse%20Substrings%20Between%20Each%20Pair%20of%20Parentheses/) |
 | 1200 | Minimum Absolute Difference | Easy | Array / Sorting | [View](./1200.%20Minimum%20Absolute%20Difference/) |
+| 1201 | Ugly Number III | Medium | Math / Binary Search / Combinatorics / Number Theory / Least Common Multiple / Euclidean Algorithm / Greatest Common Divisor / Inclusion-Exclusion Principle | [View](./1201.%20Ugly%20Number%20III/) |
 | 1254 | Number of Closed Islands | Medium | Array / DFS / BFS / Union-Find / Matrix | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1260 | Shift 2D Grid | Easy | Array / Matrix / Simulation | [View](./1260.%20Shift%202D%20Grid/) |
 | 1266 | Minimum Time Visiting All Points | Easy | Array / Math / Geometry | [View](./1266.%20Minimum%20Time%20Visiting%20All%20Points/) |
@@ -760,6 +765,7 @@ Both indexes start small and expand naturally.
 | 153 | Find Minimum in Rotated Sorted Array | Medium | [View](./153.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array/) |
 | 154 | Find Minimum in Rotated Sorted Array II | Hard | [View](./154.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II/) |
 | 744 | Find Smallest Letter Greater Than Target | Easy | [View](./744.%20Find%20Smallest%20Letter%20Greater%20Than%20Target/) |
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
 | 1292 | Maximum Side Length of a Square with Sum Less than or Equal to Threshold | Medium | [View](./1292.%20Maximum%20Side%20Length%20of%20a%20Square%20with%20Sum%20Less%20than%20or%20Equal%20to%20Threshold/) |
 | 1351 | Count Negative Numbers in a Sorted Matrix | Easy | [View](./1351.%20Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix/) |
 | 1385 | Find the Distance Value Between Two Arrays | Easy | [View](./1385.%20Find%20the%20Distance%20Value%20Between%20Two%20Arrays/) |
@@ -835,6 +841,7 @@ Both indexes start small and expand naturally.
 ### Combinatorics
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
 | 1411 | Number of Ways to Paint N × 3 Grid | Hard | [View](./1411.%20Number%20of%20Ways%20to%20Paint%20N%20×%203%20Grid/) |
 | 1569 | Number of Ways to Reorder Array to Get Same BST | Hard | [View](./1569.%20Number%20of%20Ways%20to%20Reorder%20Array%20to%20Get%20Same%20BST/) |
 | 1621 | Number of Sets of K Non-Overlapping Line Segments | Medium | [View](./1621.%20Number%20of%20Sets%20of%20K%20Non-Overlapping%20Line%20Segments/) |
@@ -986,6 +993,11 @@ Both indexes start small and expand naturally.
 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Hard | [View](./3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/) |
 | 3751 | Total Waviness of Numbers in Range I | Medium | [View](./3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I/) |
 | 3886 | Sum of Sortable Integers | Hard | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
+### Euclidean Algorithm
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
+
 ### Fermat's Little Theorem
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
@@ -1048,6 +1060,11 @@ Both indexes start small and expand naturally.
 | 3700 | Number of ZigZag Arrays II | Hard | [View](./3700.%20Number%20of%20ZigZag%20Arrays%20II/) |
 ### Graph Theory
 | # | Title | Difficulty | Solution |
+### Greatest Common Divisor
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
+
 |---|--------|------------|---------|
 | 2076 | Process Restricted Friend Requests | Hard | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
@@ -1191,6 +1208,11 @@ Both indexes start small and expand naturally.
 | 2333 | Minimum Sum of Squared Difference | Medium | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
 | 2402 | Meeting Rooms III | Hard | [View](./2402.%20Meeting%20Rooms%20III/) |
 | 3013 | Divide an Array Into Subarrays With Minimum Cost II | Hard | [View](./3013.%20Divide%20an%20Array%20Into%20Subarrays%20With%20Minimum%20Cost%20II/) |
+### Inclusion-Exclusion Principle
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
+
 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | [View](./3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/) |
 | 3510 | Minimum Pair Removal to Sort Array II | Hard | [View](./3510.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20II/) |
 | 3650 | Minimum Cost Path with Edge Reversals | Medium | [View](./3650.%20Minimum%20Cost%20Path%20with%20Edge%20Reversals/) |
@@ -1201,6 +1223,11 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 3312 | Sorted GCD Pair Queries | Hard | [View](./3312.%20Sorted%20GCD%20Pair%20Queries/) |
+### Least Common Multiple
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
+
 
 ### Line Sweep
 | # | Title | Difficulty | Solution |
@@ -1237,6 +1264,7 @@ Both indexes start small and expand naturally.
 | 836 | Rectangle Overlap | Easy | [View](./836.%20Rectangle%20Overlap/) |
 | 840 | Magic Squares In Grid | Medium | [View](./840.%20Magic%20Squares%20In%20Grid/) |
 | 877 | Stone Game | Medium | [View](./877.%20Stone%20Game/) |
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
 | 1266 | Minimum Time Visiting All Points | Easy | [View](./1266.%20Minimum%20Time%20Visiting%20All%20Points/) |
 | 1291 | Sequential Digits | Medium | [View](./1291.%20Sequential%20Digits/) |
 | 1344 | Angle Between Hands of a Clock | Medium | [View](./1344.%20Angle%20Between%20Hands%20of%20a%20Clock/) |
@@ -1392,6 +1420,7 @@ Both indexes start small and expand naturally.
 ### Number Theory
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
+| 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
 | 1979 | Find Greatest Common Divisor of Array | Easy | [View](./1979.%20Find%20Greatest%20Common%20Divisor%20of%20Array/) |
 | 3116 | Kth Smallest Amount With Single Denomination Combination | Hard | [View](./3116.%20Kth%20Smallest%20Amount%20With%20Single%20Denomination%20Combination/) |
 | 3312 | Sorted GCD Pair Queries | Hard | [View](./3312.%20Sorted%20GCD%20Pair%20Queries/) |
