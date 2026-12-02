@@ -32,9 +32,9 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 182 | [View](#array) |
+| Array | 183 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
-| BFS | 20 | [View](#bfs) |
+| BFS | 21 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
 | Binary Lifting | 1 | [View](#binary-lifting) |
 | Binary Search | 30 | [View](#binary-search) |
@@ -46,7 +46,7 @@ Both indexes start small and expand naturally.
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 15 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
-| DFS | 17 | [View](#dfs) |
+| DFS | 18 | [View](#dfs) |
 | Design | 4 | [View](#design) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
 | Dynamic Programming | 60 | [View](#dynamic-programming) |
@@ -63,7 +63,7 @@ Both indexes start small and expand naturally.
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 49 | [View](#hash-table) |
+| Hash Table | 50 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
@@ -88,10 +88,10 @@ Both indexes start small and expand naturally.
 | Shortest Path | 6 | [View](#shortest-path) |
 | Simulation | 32 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
-| Sorting | 48 | [View](#sorting) |
+| Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 16 | [View](#stack) |
-| String | 88 | [View](#string) |
+| String | 89 | [View](#string) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 1 | [View](#topological-sort) |
@@ -99,7 +99,7 @@ Both indexes start small and expand naturally.
 | Tree | 13 | [View](#tree) |
 | Two Pointers | 15 | [View](#two-pointers) |
 | Union Find | 4 | [View](#union-find) |
-| Union-Find | 6 | [View](#union-find) |
+| Union-Find | 7 | [View](#union-find) |
 | XOR | 5 | [View](#xor) |
 | Zero-Sum Game | 1 | [View](#zero-sum-game) |
 
@@ -165,6 +165,7 @@ Both indexes start small and expand naturally.
 | 1190 | Reverse Substrings Between Each Pair of Parentheses | Medium | String / Stack / Bracket Sequences | [View](./1190.%20Reverse%20Substrings%20Between%20Each%20Pair%20of%20Parentheses/) |
 | 1200 | Minimum Absolute Difference | Easy | Array / Sorting | [View](./1200.%20Minimum%20Absolute%20Difference/) |
 | 1201 | Ugly Number III | Medium | Math / Binary Search / Combinatorics / Number Theory / Least Common Multiple / Euclidean Algorithm / Greatest Common Divisor / Inclusion-Exclusion Principle | [View](./1201.%20Ugly%20Number%20III/) |
+| 1202 | Smallest String With Swaps | Medium | Array / Hash Table / String / DFS / BFS / Union-Find / Sorting | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1254 | Number of Closed Islands | Medium | Array / DFS / BFS / Union-Find / Matrix | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1260 | Shift 2D Grid | Easy | Array / Matrix / Simulation | [View](./1260.%20Shift%202D%20Grid/) |
 | 1266 | Minimum Time Visiting All Points | Easy | Array / Math / Geometry | [View](./1266.%20Minimum%20Time%20Visiting%20All%20Points/) |
@@ -550,6 +551,7 @@ Both indexes start small and expand naturally.
 | 961 | N-Repeated Element in Size 2N Array | Easy | [View](./961.%20N-Repeated%20Element%20in%20Size%202N%20Array/) |
 | 1140 | Stone Game II | Medium | [View](./1140.%20Stone%20Game%20II/) |
 | 1200 | Minimum Absolute Difference | Easy | [View](./1200.%20Minimum%20Absolute%20Difference/) |
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1260 | Shift 2D Grid | Easy | [View](./1260.%20Shift%202D%20Grid/) |
 | 1266 | Minimum Time Visiting All Points | Easy | [View](./1266.%20Minimum%20Time%20Visiting%20All%20Points/) |
@@ -735,6 +737,7 @@ Both indexes start small and expand naturally.
 | 301 | Remove Invalid Parentheses | Hard | [View](./301.%20Remove%20Invalid%20Parentheses/) |
 | 1096 | Brace Expansion II | Hard | [View](./1096.%20Brace%20Expansion%20II/) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [View](./1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree/) |
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1267 | Count Servers that Communicate | Medium | [View](./1267.%20Count%20Servers%20that%20Communicate/) |
 | 1301 | Number of Paths with Max Score | Hard | [View](./1301.%20Number%20of%20Paths%20with%20Max%20Score/) |
@@ -884,6 +887,7 @@ Both indexes start small and expand naturally.
 | 110 | Balanced Binary Tree | Easy | [View](./110.%20Balanced%20Binary%20Tree/) |
 | 865 | Smallest Subtree with all the Deepest Nodes | Medium | [View](./865.%20Smallest%20Subtree%20with%20all%20the%20Deepest%20Nodes/) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [View](./1022.%20Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers/) |
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1267 | Count Servers that Communicate | Medium | [View](./1267.%20Count%20Servers%20that%20Communicate/) |
 | 1306 | Jump Game III | Medium | [View](./1306.%20Jump%20Game%20III/) |
@@ -1156,6 +1160,7 @@ Both indexes start small and expand naturally.
 | 961 | N-Repeated Element in Size 2N Array | Easy | [View](./961.%20N-Repeated%20Element%20in%20Size%202N%20Array/) |
 | 1096 | Brace Expansion II | Hard | [View](./1096.%20Brace%20Expansion%20II/) |
 | 1189 | Maximum Number of Balloons | Easy | [View](./1189.%20Maximum%20Number%20of%20Balloons/) |
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1331 | Rank Transform of an Array | Easy | [View](./1331.%20Rank%20Transform%20of%20an%20Array/) |
 | 1345 | Jump Game IV | Hard | [View](./1345.%20Jump%20Game%20IV/) |
 | 1357 | Apply Discount Every n Orders | Medium | [View](./1357.%20Apply%20Discount%20Every%20n%20Orders/) |
@@ -1585,6 +1590,7 @@ Both indexes start small and expand naturally.
 | 628 | Maximum Product of Three Numbers | Easy | [View](./628.%20Maximum%20Product%20of%20Three%20Numbers/) |
 | 1096 | Brace Expansion II | Hard | [View](./1096.%20Brace%20Expansion%20II/) |
 | 1200 | Minimum Absolute Difference | Easy | [View](./1200.%20Minimum%20Absolute%20Difference/) |
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1288 | Remove Covered Intervals | Medium | [View](./1288.%20Remove%20Covered%20Intervals/) |
 | 1331 | Rank Transform of an Array | Easy | [View](./1331.%20Rank%20Transform%20of%20an%20Array/) |
 | 1356 | Sort Integers by The Number of 1 Bits | Easy | [View](./1356.%20Sort%20Integers%20by%20The%20Number%20of%201%20Bits/) |
@@ -1681,6 +1687,7 @@ Both indexes start small and expand naturally.
 | 1111 | Maximum Nesting Depth of Two Valid Parentheses Strings | Medium | [View](./1111.%20Maximum%20Nesting%20Depth%20of%20Two%20Valid%20Parentheses%20Strings/) |
 | 1189 | Maximum Number of Balloons | Easy | [View](./1189.%20Maximum%20Number%20of%20Balloons/) |
 | 1190 | Reverse Substrings Between Each Pair of Parentheses | Medium | [View](./1190.%20Reverse%20Substrings%20Between%20Each%20Pair%20of%20Parentheses/) |
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1291 | Sequential Digits | Medium | [View](./1291.%20Sequential%20Digits/) |
 | 1320 | Minimum Distance to Type a Word Using Two Fingers | Hard | [View](./1320.%20Minimum%20Distance%20to%20Type%20a%20Word%20Using%20Two%20Fingers/) |
 | 1358 | Number of Substrings Containing All Three Characters | Medium | [View](./1358.%20Number%20of%20Substrings%20Containing%20All%20Three%20Characters/) |
@@ -1815,6 +1822,7 @@ Both indexes start small and expand naturally.
 ### Union-Find
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
+| 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1267 | Count Servers that Communicate | Medium | [View](./1267.%20Count%20Servers%20that%20Communicate/) |
 | 1569 | Number of Ways to Reorder Array to Get Same BST | Hard | [View](./1569.%20Number%20of%20Ways%20to%20Reorder%20Array%20to%20Get%20Same%20BST/) |
