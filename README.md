@@ -34,7 +34,7 @@ Both indexes start small and expand naturally.
 |----------|--------------------|------|
 | Array | 183 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
-| BFS | 21 | [View](#bfs) |
+| BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
 | Binary Lifting | 1 | [View](#binary-lifting) |
 | Binary Search | 30 | [View](#binary-search) |
@@ -46,8 +46,9 @@ Both indexes start small and expand naturally.
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 15 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
-| DFS | 18 | [View](#dfs) |
+| DFS | 19 | [View](#dfs) |
 | Design | 4 | [View](#design) |
+| Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
 | Dynamic Programming | 60 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
@@ -57,7 +58,7 @@ Both indexes start small and expand naturally.
 | GCD | 5 | [View](#gcd) |
 | Geometry | 8 | [View](#geometry) |
 | Graph | 17 | [View](#graph) |
-| Graph Theory | 2 | [View](#graph-theory) |
+| Graph Theory | 3 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
 | Greedy | 57 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
@@ -94,7 +95,7 @@ Both indexes start small and expand naturally.
 | String | 89 | [View](#string) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
-| Topological Sort | 1 | [View](#topological-sort) |
+| Topological Sort | 2 | [View](#topological-sort) |
 | Trie | 3 | [View](#trie) |
 | Tree | 13 | [View](#tree) |
 | Two Pointers | 15 | [View](#two-pointers) |
@@ -166,6 +167,7 @@ Both indexes start small and expand naturally.
 | 1200 | Minimum Absolute Difference | Easy | Array / Sorting | [View](./1200.%20Minimum%20Absolute%20Difference/) |
 | 1201 | Ugly Number III | Medium | Math / Binary Search / Combinatorics / Number Theory / Least Common Multiple / Euclidean Algorithm / Greatest Common Divisor / Inclusion-Exclusion Principle | [View](./1201.%20Ugly%20Number%20III/) |
 | 1202 | Smallest String With Swaps | Medium | Array / Hash Table / String / DFS / BFS / Union-Find / Sorting | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
+| 1203 | Sort Items by Groups Respecting Dependencies | Hard | DFS / BFS / Graph Theory / Topological Sort / Directed Acyclic Graph | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | 1254 | Number of Closed Islands | Medium | Array / DFS / BFS / Union-Find / Matrix | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1260 | Shift 2D Grid | Easy | Array / Matrix / Simulation | [View](./1260.%20Shift%202D%20Grid/) |
 | 1266 | Minimum Time Visiting All Points | Easy | Array / Math / Geometry | [View](./1266.%20Minimum%20Time%20Visiting%20All%20Points/) |
@@ -738,6 +740,7 @@ Both indexes start small and expand naturally.
 | 1096 | Brace Expansion II | Hard | [View](./1096.%20Brace%20Expansion%20II/) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [View](./1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree/) |
 | 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
+| 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1267 | Count Servers that Communicate | Medium | [View](./1267.%20Count%20Servers%20that%20Communicate/) |
 | 1301 | Number of Paths with Max Score | Hard | [View](./1301.%20Number%20of%20Paths%20with%20Max%20Score/) |
@@ -888,6 +891,7 @@ Both indexes start small and expand naturally.
 | 865 | Smallest Subtree with all the Deepest Nodes | Medium | [View](./865.%20Smallest%20Subtree%20with%20all%20the%20Deepest%20Nodes/) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [View](./1022.%20Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers/) |
 | 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
+| 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | 1254 | Number of Closed Islands | Medium | [View](./1254.%20Number%20of%20Closed%20Islands/) |
 | 1267 | Count Servers that Communicate | Medium | [View](./1267.%20Count%20Servers%20that%20Communicate/) |
 | 1306 | Jump Game III | Medium | [View](./1306.%20Jump%20Game%20III/) |
@@ -910,6 +914,11 @@ Both indexes start small and expand naturally.
 | 1357 | Apply Discount Every n Orders | Medium | [View](./1357.%20Apply%20Discount%20Every%20n%20Orders/) |
 | 1622 | Fancy Sequence | Hard | [View](./1622.%20Fancy%20Sequence/) |
 | 2069 | Walking Robot Simulation II | Medium | [View](./2069.%20Walking%20Robot%20Simulation%20II/) |
+### Directed Acyclic Graph
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
+
 
 ### Divide and Conquer
 | # | Title | Difficulty | Solution |
@@ -1065,6 +1074,7 @@ Both indexes start small and expand naturally.
 ### Graph Theory
 | # | Title | Difficulty | Solution |
 ### Greatest Common Divisor
+| 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
@@ -1767,6 +1777,7 @@ Both indexes start small and expand naturally.
 ### Topological Sort
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
+| 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | 3620 | Network Recovery Pathways | Hard | [View](./3620.%20Network%20Recovery%20Pathways/) |
 
 ### Tree
