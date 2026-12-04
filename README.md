@@ -92,13 +92,13 @@ Both indexes start small and expand naturally.
 | Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 16 | [View](#stack) |
-| String | 89 | [View](#string) |
+| String | 90 | [View](#string) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 2 | [View](#topological-sort) |
 | Trie | 3 | [View](#trie) |
 | Tree | 13 | [View](#tree) |
-| Two Pointers | 15 | [View](#two-pointers) |
+| Two Pointers | 16 | [View](#two-pointers) |
 | Union Find | 4 | [View](#union-find) |
 | Union-Find | 7 | [View](#union-find) |
 | XOR | 5 | [View](#xor) |
@@ -444,6 +444,7 @@ Both indexes start small and expand naturally.
 | 3875 | Construct Uniform Parity Array I | Easy | Array / Math | [View](./3875.%20Construct%20Uniform%20Parity%20Array%20I/) |
 | 3876 | Construct Uniform Parity Array II | Medium | Array / Math | [View](./3876.%20Construct%20Uniform%20Parity%20Array%20II/) |
 | 3882 | Minimum XOR Path in a Grid | Medium | Array / Dynamic Programming / Bit Manipulation / Matrix | [View](./3882.%20Minimum%20XOR%20Path%20in%20a%20Grid/) |
+| 3884 | First Matching Character From Both Ends | Easy | Two Pointers / String | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
 | 3886 | Sum of Sortable Integers | Hard | Array / Math / Sorting / Enumeration | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
 | 3903 | Smallest Stable Index I | Easy | Array / Prefix Sum | [View](./3903.%20Smallest%20Stable%20Index%20I/) |
 | 3904 | Smallest Stable Index II | Medium | Array / Prefix Sum | [View](./3904.%20Smallest%20Stable%20Index%20II/) |
@@ -1762,6 +1763,7 @@ Both indexes start small and expand naturally.
 | 3838 | Weighted Word Mapping | Easy | [View](./3838.%20Weighted%20Word%20Mapping/) |
 | 3841 | Palindromic Path Queries in a Tree | Hard | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
 | 3863 | Minimum Operations to Sort a String | Medium | [View](./3863.%20Minimum%20Operations%20to%20Sort%20a%20String/) |
+| 3884 | First Matching Character From Both Ends | Easy | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
 
 ### Suffix
@@ -1822,6 +1824,7 @@ Both indexes start small and expand naturally.
 | 3634 | Minimum Removals to Balance Array | Medium | [View](./3634.%20Minimum%20Removals%20to%20Balance%20Array/) |
 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Hard | [View](./3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
+| 3884 | First Matching Character From Both Ends | Easy | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
 
 ### Union Find
 | # | Title | Difficulty | Solution |
