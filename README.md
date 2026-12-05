@@ -87,12 +87,12 @@ Both indexes start small and expand naturally.
 | Run-Length Encoding | 2 | [View](#run-length-encoding) |
 | Segment Tree | 9 | [View](#segment-tree) |
 | Shortest Path | 6 | [View](#shortest-path) |
-| Simulation | 32 | [View](#simulation) |
+| Simulation | 33 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
 | Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
-| Stack | 16 | [View](#stack) |
-| String | 90 | [View](#string) |
+| Stack | 17 | [View](#stack) |
+| String | 91 | [View](#string) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 2 | [View](#topological-sort) |
@@ -381,6 +381,7 @@ Both indexes start small and expand naturally.
 | 3551 | Minimum Swaps to Sort by Digit Sum | Medium | Array / Hash Table / Sorting | [View](./3551.%20Minimum%20Swaps%20to%20Sort%20by%20Digit%20Sum/) |
 | 3558 | Number of Ways to Assign Edge Weights I | Medium | Tree / BFS / Math | [View](./3558.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20I/) |
 | 3559 | Number of Ways to Assign Edge Weights II | Hard | Tree / Lowest Common Ancestor / Math | [View](./3559.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20II/) |
+| 3561 | Resulting String After Adjacent Removals | Medium | String / Stack / Simulation | [View](./3561.%20Resulting%20String%20After%20Adjacent%20Removals/) |
 | 3567 | Minimum Absolute Difference in Sliding Submatrix | Medium | Array / Matrix / Sliding Window / Sorting | [View](./3567.%20Minimum%20Absolute%20Difference%20in%20Sliding%20Submatrix/) |
 | 3568 | Minimum Moves to Clean the Classroom | Medium | Array / Hash Table / Bit Manipulation / BFS / Matrix | [View](./3568.%20Minimum%20Moves%20to%20Clean%20the%20Classroom/) |
 | 3600 | Maximize Spanning Tree Stability with Upgrades | Hard | Graph / Union Find / Binary Search / Greedy | [View](./3600.%20Maximize%20Spanning%20Tree%20Stability%20with%20Upgrades/) |
@@ -1563,6 +1564,7 @@ Both indexes start small and expand naturally.
 | 3507 | Minimum Pair Removal to Sort Array I | Easy | [View](./3507.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20I/) |
 | 3510 | Minimum Pair Removal to Sort Array II | Hard | [View](./3510.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20II/) |
 | 3510 | Minimum Pair Removal to Sort Array II | Hard | [View](./3510.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20II/) |
+| 3561 | Resulting String After Adjacent Removals | Medium | [View](./3561.%20Resulting%20String%20After%20Adjacent%20Removals/) |
 | 3612 | Process String with Special Operations I | Medium | [View](./3612.%20Process%20String%20with%20Special%20Operations%20I/) |
 | 3614 | Process String with Special Operations II | Hard | [View](./3614.%20Process%20String%20with%20Special%20Operations%20II/) |
 | 3633 | Earliest Finish Time for Land and Water Rides I | Easy | [View](./3633.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20I/) |
@@ -1671,6 +1673,7 @@ Both indexes start small and expand naturally.
 | 1653 | Minimum Deletions to Make String Balanced | Medium | [View](./1653.%20Minimum%20Deletions%20to%20Make%20String%20Balanced/) |
 | 2751 | Robot Collisions | Hard | [View](./2751.%20Robot%20Collisions/) |
 | 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [View](./3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/) |
+| 3561 | Resulting String After Adjacent Removals | Medium | [View](./3561.%20Resulting%20String%20After%20Adjacent%20Removals/) |
 
 ### String
 | # | Title | Difficulty | Solution |
@@ -1751,6 +1754,7 @@ Both indexes start small and expand naturally.
 | 3501 | Maximize Active Section with Trade II | Hard | [View](./3501.%20Maximize%20Active%20Section%20with%20Trade%20II/) |
 | 3517 | Smallest Palindromic Rearrangement I | Medium | [View](./3517.%20Smallest%20Palindromic%20Rearrangement%20I/) |
 | 3518 | Smallest Palindromic Rearrangement II | Hard | [View](./3518.%20Smallest%20Palindromic%20Rearrangement%20II/) |
+| 3561 | Resulting String After Adjacent Removals | Medium | [View](./3561.%20Resulting%20String%20After%20Adjacent%20Removals/) |
 | 3612 | Process String with Special Operations I | Medium | [View](./3612.%20Process%20String%20with%20Special%20Operations%20I/) |
 | 3614 | Process String with Special Operations II | Hard | [View](./3614.%20Process%20String%20with%20Special%20Operations%20II/) |S
 | 3666 | Minimum Operations to Equalize Binary String | Hard | [View](./3666.%20Minimum%20Operations%20to%20Equalize%20Binary%20String/) |
