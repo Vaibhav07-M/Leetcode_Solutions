@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 183 | [View](#array) |
+| Array | 184 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -46,19 +46,21 @@ Both indexes start small and expand naturally.
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 15 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
-| DFS | 19 | [View](#dfs) |
+| DFS | 20 | [View](#dfs) |
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
 | Dynamic Programming | 60 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
+| Eulerian Circuit | 1 | [View](#eulerian-circuit) |
+| Eulerian Path | 1 | [View](#eulerian-path) |
 | Fermat's Little Theorem | 1 | [View](#fermats-little-theorem) |
 | Game Theory | 9 | [View](#game-theory) |
 | GCD | 5 | [View](#gcd) |
 | Geometry | 8 | [View](#geometry) |
 | Graph | 17 | [View](#graph) |
-| Graph Theory | 3 | [View](#graph-theory) |
+| Graph Theory | 4 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
 | Greedy | 57 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
@@ -86,6 +88,7 @@ Both indexes start small and expand naturally.
 | Rolling Hash | 2 | [View](#rolling-hash) |
 | Run-Length Encoding | 2 | [View](#run-length-encoding) |
 | Segment Tree | 9 | [View](#segment-tree) |
+| Semi-Eulerian Graph | 1 | [View](#semi-eulerian-graph) |
 | Shortest Path | 6 | [View](#shortest-path) |
 | Simulation | 33 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
@@ -262,6 +265,7 @@ Both indexes start small and expand naturally.
 | 2089 | Find Target Indices After Sorting Array | Easy | Array / Binary Search / Sorting | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | Array / Greedy | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2095 | Delete the Middle Node of a Linked List | Medium | Linked List / Two Pointers | [View](./2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List/) |
+| 2097 | Valid Arrangement of Pairs | Hard | Array / DFS / Graph Theory / Eulerian Circuit / Eulerian Path / Semi-Eulerian Graph | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 2124 | Check if All A's Appears Before All B's | Easy | String | [View](./2124.%20Check%20if%20All%20A's%20Appears%20Before%20All%20B's/) |
 | 2126 | Destroying Asteroids | Medium | Greedy / Sorting | [View](./2126.%20Destroying%20Asteroids/) |
 | 2130 | Maximum Twin Sum of a Linked List | Medium | Linked List / Two Pointers | [View](./2130.%20Maximum%20Twin%20Sum%20of%20a%20Linked%20List/) |
@@ -610,6 +614,7 @@ Both indexes start small and expand naturally.
 | 2078 | Two Furthest Houses With Different Colors | Easy | [View](./2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/) |
 | 2089 | Find Target Indices After Sorting Array | Easy | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
+| 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 2161 | Partition Array According to Given Pivot | Easy | [View](./2161.%20Partition%20Array%20According%20to%20Given%20Pivot/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
@@ -903,6 +908,7 @@ Both indexes start small and expand naturally.
 | 1391 | Check if There is a Valid Path in a Grid | Medium | [View](./1391.%20Check%20if%20There%20is%20a%20Valid%20Path%20in%20a%20Grid/) |
 | 1559 | Detect Cycles in 2D Grid | Medium | [View](./1559.%20Detect%20Cycles%20in%202D%20Grid/) |
 | 1970 | Last Day Where You Can Still Cross | Hard | [View](./1970.%20Last%20Day%20Where%20You%20Can%20Still%20Cross/) |
+| 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 2265 | Count Nodes Equal to Average of Subtree | Medium | [View](./2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/) |
 | 3310 | Remove Methods From Project | Medium | [View](./3310.%20Remove%20Methods%20From%20Project/) |
 | 3331 | Find Subtree Sizes After Changes | Medium | [View](./3331.%20Find%20Subtree%20Sizes%20After%20Changes/) |
@@ -1012,6 +1018,16 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
+### Eulerian Circuit
+### Eulerian Path
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
+
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
+
 
 ### Fermat's Little Theorem
 | # | Title | Difficulty | Solution |
@@ -1076,6 +1092,7 @@ Both indexes start small and expand naturally.
 ### Graph Theory
 | # | Title | Difficulty | Solution |
 ### Greatest Common Divisor
+| 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
@@ -1515,6 +1532,11 @@ Both indexes start small and expand naturally.
 | 3841 | Palindromic Path Queries in a Tree | Hard | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
 
 ### Segment Tree
+### Semi-Eulerian Graph
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
+
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 1622 | Fancy Sequence | Hard | [View](./1622.%20Fancy%20Sequence/) |
