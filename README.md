@@ -50,7 +50,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 60 | [View](#dynamic-programming) |
+| Dynamic Programming | 61 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -62,7 +62,7 @@ Both indexes start small and expand naturally.
 | Graph | 17 | [View](#graph) |
 | Graph Theory | 4 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
-| Greedy | 57 | [View](#greedy) |
+| Greedy | 58 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
@@ -95,7 +95,7 @@ Both indexes start small and expand naturally.
 | Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 17 | [View](#stack) |
-| String | 91 | [View](#string) |
+| String | 92 | [View](#string) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 2 | [View](#topological-sort) |
@@ -262,6 +262,7 @@ Both indexes start small and expand naturally.
 | 2075 | Decode the Slanted Ciphertext | Medium | String / Matrix / Simulation | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
 | 2076 | Process Restricted Friend Requests | Hard | Union-Find / Graph Theory | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | Array | [View](./2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/) |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | String / Dynamic Programming / Greedy | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2089 | Find Target Indices After Sorting Array | Easy | Array / Binary Search / Sorting | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | Array / Greedy | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2095 | Delete the Middle Node of a Linked List | Medium | Linked List / Two Pointers | [View](./2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List/) |
@@ -968,6 +969,7 @@ Both indexes start small and expand naturally.
 | 1621 | Number of Sets of K Non-Overlapping Line Segments | Medium | [View](./1621.%20Number%20of%20Sets%20of%20K%20Non-Overlapping%20Line%20Segments/) |
 | 1653 | Minimum Deletions to Make String Balanced | Medium | [View](./1653.%20Minimum%20Deletions%20to%20Make%20String%20Balanced/) |
 | 1872 | Stone Game VIII | Hard | [View](./1872.%20Stone%20Game%20VIII/) |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2463 | Minimum Total Distance Traveled | Hard | [View](./2463.%20Minimum%20Total%20Distance%20Traveled/) |
 | 2472 | Maximum Number of Non-overlapping Palindrome Substrings | Hard | [View](./2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings/) |
@@ -1130,6 +1132,7 @@ Both indexes start small and expand naturally.
 | 1927 | Sum Game | Medium | [View](./1927.%20Sum%20Game/) |
 | 1975 | Maximum Matrix Sum | Medium | [View](./1975.%20Maximum%20Matrix%20Sum/) |
 | 2029 | Stone Game IX | Medium | [View](./2029.%20Stone%20Game%20IX/) |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2126 | Destroying Asteroids | Medium | [View](./2126.%20Destroying%20Asteroids/) |
 | 2144 | Minimum Cost of Buying Candies With Discount | Easy | [View](./2144.%20Minimum%20Cost%20of%20Buying%20Candies%20With%20Discount/) |
@@ -1745,6 +1748,7 @@ Both indexes start small and expand naturally.
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | [View](./1967.%20Number%20of%20Strings%20That%20Appear%20as%20Substrings%20in%20Word/) |
 | 1980 | Find Unique Binary String | Medium | [View](./1980.%20Find%20Unique%20Binary%20String/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2124 | Check if All A's Appears Before All B's | Easy | [View](./2124.%20Check%20if%20All%20A's%20Appears%20Before%20All%20B's/) |
 | 2243 | Calculate Digit Sum of a String | Easy | [View](./2243.%20Calculate%20Digit%20Sum%20of%20a%20String/) |
 | 2409 | Count Days Spent Together | Easy | [View](./2409.%20Count%20Days%20Spent%20Together/) |
