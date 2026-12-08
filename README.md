@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 184 | [View](#array) |
+| Array | 185 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -82,7 +82,7 @@ Both indexes start small and expand naturally.
 | Monotonic Stack | 4 | [View](#monotonic-stack) |
 | Number Theory | 8 | [View](#number-theory) |
 | Ordered Set | 3 | [View](#ordered-set) |
-| Prefix Sum | 30 | [View](#prefix-sum) |
+| Prefix Sum | 31 | [View](#prefix-sum) |
 | Queue | 1 | [View](#queue) |
 | Recursion | 3 | [View](#recursion) |
 | Rolling Hash | 2 | [View](#rolling-hash) |
@@ -275,6 +275,7 @@ Both indexes start small and expand naturally.
 | 2196 | Create Binary Tree From Descriptions | Medium | Tree / Hash Table | [View](./2196.%20Create%20Binary%20Tree%20From%20Descriptions/) |
 | 2213 | Longest Substring of One Repeating Character | Hard | Segment Tree | [View](./2213.%20Longest%20Substring%20of%20One%20Repeating%20Character/) |
 | 2243 | Calculate Digit Sum of a String | Easy | String / Simulation | [View](./2243.%20Calculate%20Digit%20Sum%20of%20a%20String/) |
+| 2256 | Minimum Average Difference | Medium | Array / Prefix Sum | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2265 | Count Nodes Equal to Average of Subtree | Medium | Tree / DFS / Binary Tree | [View](./2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | Array / Dynamic Programming / Matrix / Bracket Sequences | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | Array / Binary Search / Greedy / Sorting / Heap (Priority Queue) | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
@@ -617,6 +618,7 @@ Both indexes start small and expand naturally.
 | 2091 | Removing Minimum and Maximum From Array | Medium | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 2161 | Partition Array According to Given Pivot | Easy | [View](./2161.%20Partition%20Array%20According%20to%20Given%20Pivot/) |
+| 2256 | Minimum Average Difference | Medium | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
 | 2402 | Meeting Rooms III | Hard | [View](./2402.%20Meeting%20Rooms%20III/) |
@@ -1487,6 +1489,7 @@ Both indexes start small and expand naturally.
 | 1872 | Stone Game VIII | Hard | [View](./1872.%20Stone%20Game%20VIII/) |
 | 1878 | Get Biggest Three Rhombus Sums in a Grid | Medium | [View](./1878.%20Get%20Biggest%20Three%20Rhombus%20Sums%20in%20a%20Grid/) |
 | 1895 | Largest Magic Square | Medium | [View](./1895.%20Largest%20Magic%20Square/) |
+| 2256 | Minimum Average Difference | Medium | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2483 | Minimum Penalty for a Shop | Medium | [View](./2483.%20Minimum%20Penalty%20for%20a%20Shop/) |
 | 2574 | Left and Right Sum Differences | Easy | [View](./2574.%20Left%20and%20Right%20Sum%20Differences/) |
 | 2615 | Sum of Distances | Medium | [View](./2615.%20Sum%20of%20Distances/) |
