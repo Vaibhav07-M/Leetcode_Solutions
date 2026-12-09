@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 185 | [View](#array) |
+| Array | 186 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -66,7 +66,7 @@ Both indexes start small and expand naturally.
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 50 | [View](#hash-table) |
+| Hash Table | 51 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
@@ -95,7 +95,8 @@ Both indexes start small and expand naturally.
 | Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 17 | [View](#stack) |
-| String | 92 | [View](#string) |
+| String | 93 | [View](#string) |
+| String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 2 | [View](#topological-sort) |
@@ -278,6 +279,7 @@ Both indexes start small and expand naturally.
 | 2256 | Minimum Average Difference | Medium | Array / Prefix Sum | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2265 | Count Nodes Equal to Average of Subtree | Medium | Tree / DFS / Binary Tree | [View](./2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | Array / Dynamic Programming / Matrix / Bracket Sequences | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
+| 2301 | Match Substring After Replacement | Hard | Array / Hash Table / String / String Matching | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | Array / Binary Search / Greedy / Sorting / Heap (Priority Queue) | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
 | 2402 | Meeting Rooms III | Hard | Heap / Sorting / Simulation | [View](./2402.%20Meeting%20Rooms%20III/) |
 | 2409 | Count Days Spent Together | Easy | Math / String | [View](./2409.%20Count%20Days%20Spent%20Together/) |
@@ -620,6 +622,7 @@ Both indexes start small and expand naturally.
 | 2161 | Partition Array According to Given Pivot | Easy | [View](./2161.%20Partition%20Array%20According%20to%20Given%20Pivot/) |
 | 2256 | Minimum Average Difference | Medium | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
+| 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
 | 2402 | Meeting Rooms III | Hard | [View](./2402.%20Meeting%20Rooms%20III/) |
 | 2452 | Words Within Two Edits of Dictionary | Medium | [View](./2452.%20Words%20Within%20Two%20Edits%20of%20Dictionary/) |
@@ -1205,6 +1208,7 @@ Both indexes start small and expand naturally.
 | 1658 | Minimum Operations to Reduce X to Zero | Medium | [View](./1658.%20Minimum%20Operations%20to%20Reduce%20X%20to%20Zero/) |
 | 1807 | Evaluate the Bracket Pairs of a String | Medium | [View](./1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/) |
 | 2196 | Create Binary Tree From Descriptions | Medium | [View](./2196.%20Create%20Binary%20Tree%20From%20Descriptions/) |
+| 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2615 | Sum of Distances | Medium | [View](./2615.%20Sum%20of%20Distances/) |
 | 2747 | Count Zero Request Servers | Medium | [View](./2747.%20Count%20Zero%20Request%20Servers/) |
 | 2784 | Check if Array is Good | Easy | [View](./2784.%20Check%20if%20Array%20is%20Good/) |
@@ -1754,6 +1758,7 @@ Both indexes start small and expand naturally.
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2124 | Check if All A's Appears Before All B's | Easy | [View](./2124.%20Check%20if%20All%20A's%20Appears%20Before%20All%20B's/) |
 | 2243 | Calculate Digit Sum of a String | Easy | [View](./2243.%20Calculate%20Digit%20Sum%20of%20a%20String/) |
+| 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2409 | Count Days Spent Together | Easy | [View](./2409.%20Count%20Days%20Spent%20Together/) |
 | 2452 | Words Within Two Edits of Dictionary | Medium | [View](./2452.%20Words%20Within%20Two%20Edits%20of%20Dictionary/) |
 | 2472 | Maximum Number of Non-overlapping Palindrome Substrings | Hard | [View](./2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings/) |
@@ -1798,6 +1803,11 @@ Both indexes start small and expand naturally.
 | 3863 | Minimum Operations to Sort a String | Medium | [View](./3863.%20Minimum%20Operations%20to%20Sort%20a%20String/) |
 | 3884 | First Matching Character From Both Ends | Easy | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
+### String Matching
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
+
 
 ### Suffix
 | # | Title | Difficulty | Solution |
