@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 186 | [View](#array) |
+| Array | 187 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -66,7 +66,7 @@ Both indexes start small and expand naturally.
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 51 | [View](#hash-table) |
+| Hash Table | 52 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
@@ -90,7 +90,7 @@ Both indexes start small and expand naturally.
 | Segment Tree | 9 | [View](#segment-tree) |
 | Semi-Eulerian Graph | 1 | [View](#semi-eulerian-graph) |
 | Shortest Path | 6 | [View](#shortest-path) |
-| Simulation | 33 | [View](#simulation) |
+| Simulation | 34 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
 | Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
@@ -279,6 +279,7 @@ Both indexes start small and expand naturally.
 | 2256 | Minimum Average Difference | Medium | Array / Prefix Sum | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2265 | Count Nodes Equal to Average of Subtree | Medium | Tree / DFS / Binary Tree | [View](./2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | Array / Dynamic Programming / Matrix / Bracket Sequences | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
+| 2295 | Replace Elements in an Array | Medium | Array / Hash Table / Simulation | [View](./2295.%20Replace%20Elements%20in%20an%20Array/) |
 | 2301 | Match Substring After Replacement | Hard | Array / Hash Table / String / String Matching | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | Array / Binary Search / Greedy / Sorting / Heap (Priority Queue) | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
 | 2402 | Meeting Rooms III | Hard | Heap / Sorting / Simulation | [View](./2402.%20Meeting%20Rooms%20III/) |
@@ -622,6 +623,7 @@ Both indexes start small and expand naturally.
 | 2161 | Partition Array According to Given Pivot | Easy | [View](./2161.%20Partition%20Array%20According%20to%20Given%20Pivot/) |
 | 2256 | Minimum Average Difference | Medium | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
+| 2295 | Replace Elements in an Array | Medium | [View](./2295.%20Replace%20Elements%20in%20an%20Array/) |
 | 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2333 | Minimum Sum of Squared Difference | Medium | [View](./2333.%20Minimum%20Sum%20of%20Squared%20Difference/) |
 | 2402 | Meeting Rooms III | Hard | [View](./2402.%20Meeting%20Rooms%20III/) |
@@ -1208,6 +1210,7 @@ Both indexes start small and expand naturally.
 | 1658 | Minimum Operations to Reduce X to Zero | Medium | [View](./1658.%20Minimum%20Operations%20to%20Reduce%20X%20to%20Zero/) |
 | 1807 | Evaluate the Bracket Pairs of a String | Medium | [View](./1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/) |
 | 2196 | Create Binary Tree From Descriptions | Medium | [View](./2196.%20Create%20Binary%20Tree%20From%20Descriptions/) |
+| 2295 | Replace Elements in an Array | Medium | [View](./2295.%20Replace%20Elements%20in%20an%20Array/) |
 | 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2615 | Sum of Distances | Medium | [View](./2615.%20Sum%20of%20Distances/) |
 | 2747 | Count Zero Request Servers | Medium | [View](./2747.%20Count%20Zero%20Request%20Servers/) |
@@ -1583,6 +1586,7 @@ Both indexes start small and expand naturally.
 | 2069 | Walking Robot Simulation II | Medium | [View](./2069.%20Walking%20Robot%20Simulation%20II/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
 | 2243 | Calculate Digit Sum of a String | Easy | [View](./2243.%20Calculate%20Digit%20Sum%20of%20a%20String/) |
+| 2295 | Replace Elements in an Array | Medium | [View](./2295.%20Replace%20Elements%20in%20an%20Array/) |
 | 2402 | Meeting Rooms III | Hard | [View](./2402.%20Meeting%20Rooms%20III/) |
 | 2751 | Robot Collisions | Hard | [View](./2751.%20Robot%20Collisions/) |
 | 2839 | Check if Strings Can be Made Equal With Operations I | Easy | [View](./2839.%20Check%20if%20Strings%20Can%20be%20Made%20Equal%20With%20Operations%20I/) |
