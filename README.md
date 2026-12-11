@@ -95,14 +95,14 @@ Both indexes start small and expand naturally.
 | Sorting | 49 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 17 | [View](#stack) |
-| String | 93 | [View](#string) |
+| String | 94 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 2 | [View](#topological-sort) |
 | Trie | 3 | [View](#trie) |
 | Tree | 13 | [View](#tree) |
-| Two Pointers | 16 | [View](#two-pointers) |
+| Two Pointers | 17 | [View](#two-pointers) |
 | Union Find | 4 | [View](#union-find) |
 | Union-Find | 7 | [View](#union-find) |
 | XOR | 5 | [View](#xor) |
@@ -464,6 +464,7 @@ Both indexes start small and expand naturally.
 | 3947 | Maximum Number of Items From Sale II | Medium | Array / Greedy / Sorting / Heap (Priority Queue) | [View](./3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/) |
 | 3963 | Create Grid With Exactly One Path | Easy |  | [View](./3963.%20Create%20Grid%20With%20Exactly%20One%20Path/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | String / Graph Theory / Heap (Priority Queue) / Shortest Path | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
+| 3983 | Subsequence After One Replacement | Medium | Two Pointers / String | [View](./3983.%20Subsequence%20After%20One%20Replacement/) |
 
 ---
 ### Bracket Sequences
@@ -1807,6 +1808,7 @@ Both indexes start small and expand naturally.
 | 3863 | Minimum Operations to Sort a String | Medium | [View](./3863.%20Minimum%20Operations%20to%20Sort%20a%20String/) |
 | 3884 | First Matching Character From Both Ends | Easy | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
+| 3983 | Subsequence After One Replacement | Medium | [View](./3983.%20Subsequence%20After%20One%20Replacement/) |
 ### String Matching
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
@@ -1872,6 +1874,7 @@ Both indexes start small and expand naturally.
 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Hard | [View](./3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
 | 3884 | First Matching Character From Both Ends | Easy | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
+| 3983 | Subsequence After One Replacement | Medium | [View](./3983.%20Subsequence%20After%20One%20Replacement/) |
 
 ### Union Find
 | # | Title | Difficulty | Solution |
