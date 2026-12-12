@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 187 | [View](#array) |
+| Array | 188 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -62,7 +62,7 @@ Both indexes start small and expand naturally.
 | Graph | 17 | [View](#graph) |
 | Graph Theory | 4 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
-| Greedy | 58 | [View](#greedy) |
+| Greedy | 59 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
@@ -73,7 +73,7 @@ Both indexes start small and expand naturally.
 | Inclusion-Exclusion Principle | 1 | [View](#inclusion-exclusion-principle) |
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
-| Math | 86 | [View](#math) |
+| Math | 87 | [View](#math) |
 | Matrix | 45 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
@@ -92,7 +92,7 @@ Both indexes start small and expand naturally.
 | Shortest Path | 6 | [View](#shortest-path) |
 | Simulation | 34 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
-| Sorting | 49 | [View](#sorting) |
+| Sorting | 50 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 17 | [View](#stack) |
 | String | 94 | [View](#string) |
@@ -431,6 +431,7 @@ Both indexes start small and expand naturally.
 | 3723 | Maximize Sum of Squares of Digits | Medium | Math / Greedy | [View](./3723.%20Maximize%20Sum%20of%20Squares%20of%20Digits/) |
 | 3727 | Maximum Alternating Sum of Squares | Medium | Array / Greedy / Sorting | [View](./3727.%20Maximum%20Alternating%20Sum%20of%20Squares/) |
 | 3731 | Find Missing Elements | Easy | Array / Hash Set | [View](./3731.%20Find%20Missing%20Elements/) |
+| 3732 | Maximum Product of Three Elements After One Replacement | Medium | Array / Math / Greedy / Sorting | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Hard | Two Pointers / String / Enumeration | [View](./3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | Array / Math | [View](./3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/) |
 | 3737 | Count Subarrays With Majority Element I | Medium | Array / Prefix Sum | [View](./3737.%20Count%20Subarrays%20With%20Majority%20Element%20I/) |
@@ -717,6 +718,7 @@ Both indexes start small and expand naturally.
 | 3721 | Longest Balanced Subarray II | Hard | [View](./3721.%20Longest%20Balanced%20Subarray%20II/) |
 | 3727 | Maximum Alternating Sum of Squares | Medium | [View](./3727.%20Maximum%20Alternating%20Sum%20of%20Squares/) |
 | 3731 | Find Missing Elements | Easy | [View](./3731.%20Find%20Missing%20Elements/) |
+| 3732 | Maximum Product of Three Elements After One Replacement | Medium | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | [View](./3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/) |
 | 3737 | Count Subarrays With Majority Element I | Medium | [View](./3737.%20Count%20Subarrays%20With%20Majority%20Element%20I/) |
 | 3739 | Count Subarrays With Majority Element II | Hard | [View](./3739.%20Count%20Subarrays%20With%20Majority%20Element%20II/) |
@@ -1171,6 +1173,7 @@ Both indexes start small and expand naturally.
 | 3720 | Lexicographically Smallest Permutation Greater Than Target | Medium | [View](./3720.%20Lexicographically%20Smallest%20Permutation%20Greater%20Than%20Target/) |
 | 3723 | Maximize Sum of Squares of Digits | Medium | [View](./3723.%20Maximize%20Sum%20of%20Squares%20of%20Digits/) |
 | 3727 | Maximum Alternating Sum of Squares | Medium | [View](./3727.%20Maximum%20Alternating%20Sum%20of%20Squares/) |
+| 3732 | Maximum Product of Three Elements After One Replacement | Medium | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
 | 3789 | Minimum Cost to Acquire Required Items | Medium | [View](./3789.%20Minimum%20Cost%20to%20Acquire%20Required%20Items/) |
 | 3946 | Maximum Number of Items From Sale I | Medium | [View](./3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I/) |
 | 3947 | Maximum Number of Items From Sale II | Medium | [View](./3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/) |
@@ -1369,6 +1372,7 @@ Both indexes start small and expand naturally.
 | 3658 | GCD of Odd and Even Sums | Easy | [View](./3658.%20GCD%20of%20Odd%20and%20Even%20Sums/) |
 | 3666 | Minimum Operations to Equalize Binary String | Hard | [View](./3666.%20Minimum%20Operations%20to%20Equalize%20Binary%20String/) |
 | 3723 | Maximize Sum of Squares of Digits | Medium | [View](./3723.%20Maximize%20Sum%20of%20Squares%20of%20Digits/) |
+| 3732 | Maximum Product of Three Elements After One Replacement | Medium | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | [View](./3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/) |
 | 3751 | Total Waviness of Numbers in Range I | Medium | [View](./3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I/) |
 | 3753 | Total Waviness of Numbers in Range II | Hard | [View](./3753.%20Total%20Waviness%20of%20Numbers%20in%20Range%20II/) |
@@ -1682,6 +1686,7 @@ Both indexes start small and expand naturally.
 | 3635 | Earliest Finish Time for Land and Water Rides II | Medium | [View](./3635.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20II/) |
 | 3661 | Maximum Walls Destroyed by Robots | Hard | [View](./3661.%20Maximum%20Walls%20Destroyed%20by%20Robots/) |
 | 3727 | Maximum Alternating Sum of Squares | Medium | [View](./3727.%20Maximum%20Alternating%20Sum%20of%20Squares/) |
+| 3732 | Maximum Product of Three Elements After One Replacement | Medium | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
 | 3886 | Sum of Sortable Integers | Hard | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
 | 3947 | Maximum Number of Items From Sale II | Medium | [View](./3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/) |
