@@ -95,7 +95,7 @@ Both indexes start small and expand naturally.
 | Sorting | 50 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 17 | [View](#stack) |
-| String | 94 | [View](#string) |
+| String | 95 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
@@ -236,6 +236,7 @@ Both indexes start small and expand naturally.
 | 1807 | Evaluate the Bracket Pairs of a String | Medium | Array / Hash Table / String | [View](./1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/) |
 | 1833 | Maximum Ice Cream Bars | Medium | Array / Greedy / Counting / Sorting | [View](./1833.%20Maximum%20Ice%20Cream%20Bars/) |
 | 1840 | Maximum Building Height | Hard | Greedy / Math / Sorting | [View](./1840.%20Maximum%20Building%20Height/) |
+| 1844 | Replace All Digits with Characters | Easy | String | [View](./1844.%20Replace%20All%20Digits%20with%20Characters/) |
 | 1846 | Maximum Element After Decreasing and Rearranging | Medium | Array / Greedy / Sorting | [View](./1846.%20Maximum%20Element%20After%20Decreasing%20and%20Rearranging/) |
 | 1848 | Minimum Distance to the Target Element | Easy | Array | [View](./1848.%20Minimum%20Distance%20to%20the%20Target%20Element/) |
 | 1855 | Maximum Distance Between a Pair of Values | Medium | Array / Two Pointers | [View](./1855.%20Maximum%20Distance%20Between%20a%20Pair%20of%20Values/) |
@@ -1759,6 +1760,7 @@ Both indexes start small and expand naturally.
 | 1758 | Minimum Changes To Make Alternating Binary String | Easy | [View](./1758.%20Minimum%20Changes%20To%20Make%20Alternating%20Binary%20String/) |
 | 1784 | Check if Binary String Has at Most One Segment of Ones | Easy | [View](./1784.%20Check%20if%20Binary%20String%20Has%20at%20Most%20One%20Segment%20of%20Ones/) |
 | 1807 | Evaluate the Bracket Pairs of a String | Medium | [View](./1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/) |
+| 1844 | Replace All Digits with Characters | Easy | [View](./1844.%20Replace%20All%20Digits%20with%20Characters/) |
 | 1871 | Jump Game VII | Medium | [View](./1871.%20Jump%20Game%20VII/) |
 | 1888 | Minimum Number of Flips to Make the Binary String Alternating | Medium | [View](./1888.%20Minimum%20Number%20of%20Flips%20to%20Make%20the%20Binary%20String%20Alternating/) |
 | 1927 | Sum Game | Medium | [View](./1927.%20Sum%20Game/) |
