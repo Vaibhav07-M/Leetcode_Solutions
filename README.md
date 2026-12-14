@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 188 | [View](#array) |
+| Array | 189 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 22 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -50,7 +50,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 61 | [View](#dynamic-programming) |
+| Dynamic Programming | 62 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -74,7 +74,7 @@ Both indexes start small and expand naturally.
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
 | Math | 87 | [View](#math) |
-| Matrix | 45 | [View](#matrix) |
+| Matrix | 46 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
 | Minimax | 5 | [View](#minimax) |
@@ -265,6 +265,7 @@ Both indexes start small and expand naturally.
 | 2076 | Process Restricted Friend Requests | Hard | Union-Find / Graph Theory | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | Array | [View](./2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | String / Dynamic Programming / Greedy | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | Array / Dynamic Programming / Matrix | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
 | 2089 | Find Target Indices After Sorting Array | Easy | Array / Binary Search / Sorting | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | Array / Greedy | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2095 | Delete the Middle Node of a Linked List | Medium | Linked List / Two Pointers | [View](./2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List/) |
@@ -620,6 +621,7 @@ Both indexes start small and expand naturally.
 | 2029 | Stone Game IX | Medium | [View](./2029.%20Stone%20Game%20IX/) |
 | 2033 | Minimum Operations to Make a Uni-Value Grid | Medium | [View](./2033.%20Minimum%20Operations%20to%20Make%20a%20Uni-Value%20Grid/) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | [View](./2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
 | 2089 | Find Target Indices After Sorting Array | Easy | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
@@ -981,6 +983,7 @@ Both indexes start small and expand naturally.
 | 1653 | Minimum Deletions to Make String Balanced | Medium | [View](./1653.%20Minimum%20Deletions%20to%20Make%20String%20Balanced/) |
 | 1872 | Stone Game VIII | Hard | [View](./1872.%20Stone%20Game%20VIII/) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2463 | Minimum Total Distance Traveled | Hard | [View](./2463.%20Minimum%20Total%20Distance%20Traveled/) |
 | 2472 | Maximum Number of Non-overlapping Palindrome Substrings | Hard | [View](./2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings/) |
@@ -1417,6 +1420,7 @@ Both indexes start small and expand naturally.
 | 1975 | Maximum Matrix Sum | Medium | [View](./1975.%20Maximum%20Matrix%20Sum/) |
 | 2033 | Minimum Operations to Make a Uni-Value Grid | Medium | [View](./2033.%20Minimum%20Operations%20to%20Make%20a%20Uni-Value%20Grid/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2573 | Find the String with LCP | Hard | [View](./2573.%20Find%20the%20String%20with%20LCP/) |
 | 2812 | Find the Safest Path in a Grid | Medium | [View](./2812.%20Find%20the%20Safest%20Path%20in%20a%20Grid/) |
