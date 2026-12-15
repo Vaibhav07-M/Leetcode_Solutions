@@ -32,9 +32,9 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 189 | [View](#array) |
+| Array | 190 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
-| BFS | 22 | [View](#bfs) |
+| BFS | 23 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
 | Binary Lifting | 1 | [View](#binary-lifting) |
 | Binary Search | 30 | [View](#binary-search) |
@@ -46,7 +46,7 @@ Both indexes start small and expand naturally.
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 15 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
-| DFS | 20 | [View](#dfs) |
+| DFS | 21 | [View](#dfs) |
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
@@ -74,7 +74,7 @@ Both indexes start small and expand naturally.
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
 | Math | 87 | [View](#math) |
-| Matrix | 46 | [View](#matrix) |
+| Matrix | 47 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
 | Minimax | 5 | [View](#minimax) |
@@ -257,6 +257,7 @@ Both indexes start small and expand naturally.
 | 1979 | Find Greatest Common Divisor of Array | Easy | Array / Math / Number Theory / GCD | [View](./1979.%20Find%20Greatest%20Common%20Divisor%20of%20Array/) |
 | 1980 | Find Unique Binary String | Medium | Array / String / Backtracking | [View](./1980.%20Find%20Unique%20Binary%20String/) |
 | 1984 | Minimum Difference Between Highest and Lowest of K Scores | Easy | Array / Sorting / Sliding Window | [View](./1984.%20Minimum%20Difference%20Between%20Highest%20and%20Lowest%20of%20K%20Scores/) |
+| 1992 | Find All Groups of Farmland | Medium | Array / DFS / BFS / Matrix | [View](./1992.%20Find%20All%20Groups%20of%20Farmland/) |
 | 2029 | Stone Game IX | Medium | Array / Math / Greedy / Counting / Game Theory | [View](./2029.%20Stone%20Game%20IX/) |
 | 2033 | Minimum Operations to Make a Uni-Value Grid | Medium | Array / Matrix / Math / Sorting | [View](./2033.%20Minimum%20Operations%20to%20Make%20a%20Uni-Value%20Grid/) |
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | Medium | Linked List | [View](./2058.%20Find%20the%20Minimum%20and%20Maximum%20Number%20of%20Nodes%20Between%20Critical%20Points/) |
@@ -618,6 +619,7 @@ Both indexes start small and expand naturally.
 | 1979 | Find Greatest Common Divisor of Array | Easy | [View](./1979.%20Find%20Greatest%20Common%20Divisor%20of%20Array/) |
 | 1980 | Find Unique Binary String | Medium | [View](./1980.%20Find%20Unique%20Binary%20String/) |
 | 1984 | Minimum Difference Between Highest and Lowest of K Scores | Easy | [View](./1984.%20Minimum%20Difference%20Between%20Highest%20and%20Lowest%20of%20K%20Scores/) |
+| 1992 | Find All Groups of Farmland | Medium | [View](./1992.%20Find%20All%20Groups%20of%20Farmland/) |
 | 2029 | Stone Game IX | Medium | [View](./2029.%20Stone%20Game%20IX/) |
 | 2033 | Minimum Operations to Make a Uni-Value Grid | Medium | [View](./2033.%20Minimum%20Operations%20to%20Make%20a%20Uni-Value%20Grid/) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | [View](./2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/) |
@@ -770,6 +772,7 @@ Both indexes start small and expand naturally.
 | 1391 | Check if There is a Valid Path in a Grid | Medium | [View](./1391.%20Check%20if%20There%20is%20a%20Valid%20Path%20in%20a%20Grid/) |
 | 1871 | Jump Game VII | Medium | [View](./1871.%20Jump%20Game%20VII/) |
 | 1970 | Last Day Where You Can Still Cross | Hard | [View](./1970.%20Last%20Day%20Where%20You%20Can%20Still%20Cross/) |
+| 1992 | Find All Groups of Farmland | Medium | [View](./1992.%20Find%20All%20Groups%20of%20Farmland/) |
 | 2492 | Minimum Score of a Path Between Two Cities | Medium | [View](./2492.%20Minimum%20Score%20of%20a%20Path%20Between%20Two%20Cities/) |
 | 2685 | Count the Number of Complete Components | Medium | [View](./2685.%20Count%20the%20Number%20of%20Complete%20Components/) |
 | 2812 | Find the Safest Path in a Grid | Medium | [View](./2812.%20Find%20the%20Safest%20Path%20in%20a%20Grid/) |
@@ -922,6 +925,7 @@ Both indexes start small and expand naturally.
 | 1391 | Check if There is a Valid Path in a Grid | Medium | [View](./1391.%20Check%20if%20There%20is%20a%20Valid%20Path%20in%20a%20Grid/) |
 | 1559 | Detect Cycles in 2D Grid | Medium | [View](./1559.%20Detect%20Cycles%20in%202D%20Grid/) |
 | 1970 | Last Day Where You Can Still Cross | Hard | [View](./1970.%20Last%20Day%20Where%20You%20Can%20Still%20Cross/) |
+| 1992 | Find All Groups of Farmland | Medium | [View](./1992.%20Find%20All%20Groups%20of%20Farmland/) |
 | 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 2265 | Count Nodes Equal to Average of Subtree | Medium | [View](./2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/) |
 | 3310 | Remove Methods From Project | Medium | [View](./3310.%20Remove%20Methods%20From%20Project/) |
@@ -1418,6 +1422,7 @@ Both indexes start small and expand naturally.
 | 1914 | Cyclically Rotating a Grid | Medium | [View](./1914.%20Cyclically%20Rotating%20a%20Grid/) |
 | 1970 | Last Day Where You Can Still Cross | Hard | [View](./1970.%20Last%20Day%20Where%20You%20Can%20Still%20Cross/) |
 | 1975 | Maximum Matrix Sum | Medium | [View](./1975.%20Maximum%20Matrix%20Sum/) |
+| 1992 | Find All Groups of Farmland | Medium | [View](./1992.%20Find%20All%20Groups%20of%20Farmland/) |
 | 2033 | Minimum Operations to Make a Uni-Value Grid | Medium | [View](./2033.%20Minimum%20Operations%20to%20Make%20a%20Uni-Value%20Grid/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
 | 2088 | Count Fertile Pyramids in a Land | Hard | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
