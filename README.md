@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 190 | [View](#array) |
+| Array | 191 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 23 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -50,7 +50,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 62 | [View](#dynamic-programming) |
+| Dynamic Programming | 63 | [View](#dynamic-programming) |
 | Enumeration | 11 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -438,6 +438,7 @@ Both indexes start small and expand naturally.
 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Hard | Two Pointers / String / Enumeration | [View](./3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | Array / Math | [View](./3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/) |
 | 3737 | Count Subarrays With Majority Element I | Medium | Array / Prefix Sum | [View](./3737.%20Count%20Subarrays%20With%20Majority%20Element%20I/) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Medium | Array / Dynamic Programming | [View](./3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element/) |
 | 3739 | Count Subarrays With Majority Element II | Hard | Array / Prefix Sum / Binary Tree / Coordinate Compression | [View](./3739.%20Count%20Subarrays%20With%20Majority%20Element%20II/) |
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | Array / Hash Table / Counting | [View](./3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I/) |
 | 3741 | Minimum Distance Between Three Equal Elements II | Medium | Array / Hash Table / Counting | [View](./3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II/) |
@@ -726,6 +727,7 @@ Both indexes start small and expand naturally.
 | 3732 | Maximum Product of Three Elements After One Replacement | Medium | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | [View](./3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/) |
 | 3737 | Count Subarrays With Majority Element I | Medium | [View](./3737.%20Count%20Subarrays%20With%20Majority%20Element%20I/) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Medium | [View](./3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element/) |
 | 3739 | Count Subarrays With Majority Element II | Hard | [View](./3739.%20Count%20Subarrays%20With%20Majority%20Element%20II/) |
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | [View](./3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I/) |
 | 3741 | Minimum Distance Between Three Equal Elements II | Medium | [View](./3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II/) |
@@ -1015,6 +1017,7 @@ Both indexes start small and expand naturally.
 | 3693 | Climbing Stairs II | Medium | [View](./3693.%20Climbing%20Stairs%20II/) |
 | 3699 | Number of ZigZag Arrays I | Hard | [View](./3699.%20Number%20of%20ZigZag%20Arrays%20I/) |
 | 3700 | Number of ZigZag Arrays II | Hard | [View](./3700.%20Number%20of%20ZigZag%20Arrays%20II/) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Medium | [View](./3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element/) |
 | 3742 | Maximum Path Score in a Grid | Medium | [View](./3742.%20Maximum%20Path%20Score%20in%20a%20Grid/) |
 | 3753 | Total Waviness of Numbers in Range II | Hard | [View](./3753.%20Total%20Waviness%20of%20Numbers%20in%20Range%20II/) |
 | 3882 | Minimum XOR Path in a Grid | Medium | [View](./3882.%20Minimum%20XOR%20Path%20in%20a%20Grid/) |
