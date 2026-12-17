@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 191 | [View](#array) |
+| Array | 192 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 23 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -51,7 +51,7 @@ Both indexes start small and expand naturally.
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
 | Dynamic Programming | 63 | [View](#dynamic-programming) |
-| Enumeration | 11 | [View](#enumeration) |
+| Enumeration | 12 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
 | Eulerian Path | 1 | [View](#eulerian-path) |
@@ -456,6 +456,7 @@ Both indexes start small and expand naturally.
 | 3867 | Sum of GCD of Formed Pairs | Medium | Array / Math / Number Theory / GCD / Sorting / Two Pointers | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
 | 3870 | Count Commas in Range | Easy | Math | [View](./3870.%20Count%20Commas%20in%20Range/) |
 | 3871 | Count Commas in Range II | Medium | Math | [View](./3871.%20Count%20Commas%20in%20Range%20II/) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | Array / Enumeration | [View](./3872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element/) |
 | 3875 | Construct Uniform Parity Array I | Easy | Array / Math | [View](./3875.%20Construct%20Uniform%20Parity%20Array%20I/) |
 | 3876 | Construct Uniform Parity Array II | Medium | Array / Math | [View](./3876.%20Construct%20Uniform%20Parity%20Array%20II/) |
 | 3882 | Minimum XOR Path in a Grid | Medium | Array / Dynamic Programming / Bit Manipulation / Matrix | [View](./3882.%20Minimum%20XOR%20Path%20in%20a%20Grid/) |
@@ -736,6 +737,7 @@ Both indexes start small and expand naturally.
 | 3838 | Weighted Word Mapping | Easy | [View](./3838.%20Weighted%20Word%20Mapping/) |
 | 3841 | Palindromic Path Queries in a Tree | Hard | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | [View](./3872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element/) |
 | 3875 | Construct Uniform Parity Array I | Easy | [View](./3875.%20Construct%20Uniform%20Parity%20Array%20I/) |
 | 3876 | Construct Uniform Parity Array II | Medium | [View](./3876.%20Construct%20Uniform%20Parity%20Array%20II/) |
 | 3882 | Minimum XOR Path in a Grid | Medium | [View](./3882.%20Minimum%20XOR%20Path%20in%20a%20Grid/) |
@@ -1036,6 +1038,7 @@ Both indexes start small and expand naturally.
 | 3720 | Lexicographically Smallest Permutation Greater Than Target | Medium | [View](./3720.%20Lexicographically%20Smallest%20Permutation%20Greater%20Than%20Target/) |
 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Hard | [View](./3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/) |
 | 3751 | Total Waviness of Numbers in Range I | Medium | [View](./3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I/) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | [View](./3872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element/) |
 | 3886 | Sum of Sortable Integers | Hard | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
 ### Euclidean Algorithm
 | # | Title | Difficulty | Solution |
