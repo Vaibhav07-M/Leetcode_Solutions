@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 192 | [View](#array) |
+| Array | 193 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 23 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -50,7 +50,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 63 | [View](#dynamic-programming) |
+| Dynamic Programming | 64 | [View](#dynamic-programming) |
 | Enumeration | 12 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -71,6 +71,7 @@ Both indexes start small and expand naturally.
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
 | Inclusion-Exclusion Principle | 1 | [View](#inclusion-exclusion-principle) |
+| Li Chao Tree | 1 | [View](#li-chao-tree) |
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
 | Math | 87 | [View](#math) |
@@ -82,7 +83,7 @@ Both indexes start small and expand naturally.
 | Monotonic Stack | 4 | [View](#monotonic-stack) |
 | Number Theory | 8 | [View](#number-theory) |
 | Ordered Set | 3 | [View](#ordered-set) |
-| Prefix Sum | 31 | [View](#prefix-sum) |
+| Prefix Sum | 32 | [View](#prefix-sum) |
 | Queue | 1 | [View](#queue) |
 | Recursion | 3 | [View](#recursion) |
 | Rolling Hash | 2 | [View](#rolling-hash) |
@@ -374,6 +375,7 @@ Both indexes start small and expand naturally.
 | 3488 | Closest Equal Element Queries | Medium | Array / Hash Table / Binary Search | [View](./3488.%20Closest%20Equal%20Element%20Queries/) |
 | 3498 | Reverse Degree of a String | Easy | String / Simulation | [View](./3498.%20Reverse%20Degree%20of%20a%20String/) |
 | 3499 | Maximize Active Section with Trade I | Medium | String / Greedy / Simulation / Run-Length Encoding | [View](./3499.%20Maximize%20Active%20Section%20with%20Trade%20I/) |
+| 3500 | Minimum Cost to Divide Array Into Subarrays | Hard | Array / Dynamic Programming / Prefix Sum / Li Chao Tree | [View](./3500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays/) |
 | 3501 | Maximize Active Section with Trade II | Hard | String / Binary Search / Segment Tree / Greedy / Run-Length Encoding | [View](./3501.%20Maximize%20Active%20Section%20with%20Trade%20II/) |
 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | Array / Hash Table / Math / Dynamic Programming / Sliding Window / Heap (Priority Queue) | [View](./3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/) |
 | 3507 | Minimum Pair Removal to Sort Array I | Easy | Array / Greedy / Simulation | [View](./3507.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20I/) |
@@ -690,6 +692,7 @@ Both indexes start small and expand naturally.
 | 3471 | Find the Largest Almost Missing Integer | Easy | [View](./3471.%20Find%20the%20Largest%20Almost%20Missing%20Integer/) |
 | 3483 | Unique 3-Digit Even Numbers | Easy | [View](./3483.%20Unique%203-Digit%20Even%20Numbers/) |
 | 3488 | Closest Equal Element Queries | Medium | [View](./3488.%20Closest%20Equal%20Element%20Queries/) |
+| 3500 | Minimum Cost to Divide Array Into Subarrays | Hard | [View](./3500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays/) |
 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | [View](./3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/) |
 | 3507 | Minimum Pair Removal to Sort Array I | Easy | [View](./3507.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20I/) |
 | 3510 | Minimum Pair Removal to Sort Array II | Hard | [View](./3510.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20II/) |
@@ -1006,6 +1009,7 @@ Both indexes start small and expand naturally.
 | 3336 | Find the Number of Subsequences With Equal GCD | Hard | [View](./3336.%20Find%20the%20Number%20of%20Subsequences%20With%20Equal%20GCD/) |
 | 3414 | Maximum Score of Non-overlapping Intervals | Hard | [View](./3414.%20Maximum%20Score%20of%20Non-overlapping%20Intervals/) |
 | 3418 | Maximum Amount of Money Robot Can Earn | Medium | [View](./3418.%20Maximum%20Amount%20of%20Money%20Robot%20Can%20Earn/) |
+| 3500 | Minimum Cost to Divide Array Into Subarrays | Hard | [View](./3500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays/) |
 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | [View](./3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/) |
 | 3514 | Number of Unique XOR Triplets II | Medium | [View](./3514.%20Number%20of%20Unique%20XOR%20Triplets%20II/) |
 | 3524 | Find X Value of Array I | Medium | [View](./3524.%20Find%20X%20Value%20of%20Array%20I/) |
@@ -1292,6 +1296,11 @@ Both indexes start small and expand naturally.
 |---|--------|------------|---------|
 | 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
 
+### Li Chao Tree
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 3500 | Minimum Cost to Divide Array Into Subarrays | Hard | [View](./3500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays/) |
+
 
 ### Line Sweep
 | # | Title | Difficulty | Solution |
@@ -1527,6 +1536,7 @@ Both indexes start small and expand naturally.
 | 3225 | Maximum Score From Grid Operations | Hard | [View](./3225.%20Maximum%20Score%20From%20Grid%20Operations/) |
 | 3312 | Sorted GCD Pair Queries | Hard | [View](./3312.%20Sorted%20GCD%20Pair%20Queries/) |
 | 3364 | Minimum Positive Sum Subarray  | Easy | [View](./3364.%20Minimum%20Positive%20Sum%20Subarray%20/) |
+| 3500 | Minimum Cost to Divide Array Into Subarrays | Hard | [View](./3500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays/) |
 | 3546 | Equal Sum Grid Partition I | Medium | [View](./3546.%20Equal%20Sum%20Grid%20Partition%20I/) |
 | 3548 | Equal Sum Grid Partition II | Hard | [View](./3548.%20Equal%20Sum%20Grid%20Partition%20II/) |
 | 3699 | Number of ZigZag Arrays I | Hard | [View](./3699.%20Number%20of%20ZigZag%20Arrays%20I/) |
