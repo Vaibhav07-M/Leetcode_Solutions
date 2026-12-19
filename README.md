@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 193 | [View](#array) |
+| Array | 194 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 23 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -96,14 +96,14 @@ Both indexes start small and expand naturally.
 | Sorting | 50 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 17 | [View](#stack) |
-| String | 95 | [View](#string) |
+| String | 96 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
 | Topological Sort | 2 | [View](#topological-sort) |
 | Trie | 3 | [View](#trie) |
 | Tree | 13 | [View](#tree) |
-| Two Pointers | 17 | [View](#two-pointers) |
+| Two Pointers | 18 | [View](#two-pointers) |
 | Union Find | 4 | [View](#union-find) |
 | Union-Find | 7 | [View](#union-find) |
 | XOR | 5 | [View](#xor) |
@@ -252,6 +252,7 @@ Both indexes start small and expand naturally.
 | 1895 | Largest Magic Square | Medium | Array / Matrix / Prefix Sum | [View](./1895.%20Largest%20Magic%20Square/) |
 | 1914 | Cyclically Rotating a Grid | Medium | Matrix / Simulation | [View](./1914.%20Cyclically%20Rotating%20a%20Grid/) |
 | 1927 | Sum Game | Medium | Math / String / Greedy / Game Theory | [View](./1927.%20Sum%20Game/) |
+| 1961 | Check If String Is a Prefix of Array | Easy | Array / Two Pointers / String | [View](./1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/) |
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | String | [View](./1967.%20Number%20of%20Strings%20That%20Appear%20as%20Substrings%20in%20Word/) |
 | 1970 | Last Day Where You Can Still Cross | Hard | Array / Binary Search / BFS / DFS / Union Find / Matrix | [View](./1970.%20Last%20Day%20Where%20You%20Can%20Still%20Cross/) |
 | 1975 | Maximum Matrix Sum | Medium | Array / Greedy / Matrix | [View](./1975.%20Maximum%20Matrix%20Sum/) |
@@ -618,6 +619,7 @@ Both indexes start small and expand naturally.
 | 1878 | Get Biggest Three Rhombus Sums in a Grid | Medium | [View](./1878.%20Get%20Biggest%20Three%20Rhombus%20Sums%20in%20a%20Grid/) |
 | 1882 | Process Tasks Using Servers | Medium | [View](./1882.%20Process%20Tasks%20Using%20Servers/) |
 | 1895 | Largest Magic Square | Medium | [View](./1895.%20Largest%20Magic%20Square/) |
+| 1961 | Check If String Is a Prefix of Array | Easy | [View](./1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/) |
 | 1970 | Last Day Where You Can Still Cross | Hard | [View](./1970.%20Last%20Day%20Where%20You%20Can%20Still%20Cross/) |
 | 1975 | Maximum Matrix Sum | Medium | [View](./1975.%20Maximum%20Matrix%20Sum/) |
 | 1979 | Find Greatest Common Divisor of Array | Easy | [View](./1979.%20Find%20Greatest%20Common%20Divisor%20of%20Array/) |
@@ -1789,6 +1791,7 @@ Both indexes start small and expand naturally.
 | 1871 | Jump Game VII | Medium | [View](./1871.%20Jump%20Game%20VII/) |
 | 1888 | Minimum Number of Flips to Make the Binary String Alternating | Medium | [View](./1888.%20Minimum%20Number%20of%20Flips%20to%20Make%20the%20Binary%20String%20Alternating/) |
 | 1927 | Sum Game | Medium | [View](./1927.%20Sum%20Game/) |
+| 1961 | Check If String Is a Prefix of Array | Easy | [View](./1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/) |
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | [View](./1967.%20Number%20of%20Strings%20That%20Appear%20as%20Substrings%20in%20Word/) |
 | 1980 | Find Unique Binary String | Medium | [View](./1980.%20Find%20Unique%20Binary%20String/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
@@ -1896,6 +1899,7 @@ Both indexes start small and expand naturally.
 | 1385 | Find the Distance Value Between Two Arrays | Easy | [View](./1385.%20Find%20the%20Distance%20Value%20Between%20Two%20Arrays/) |
 | 1855 | Maximum Distance Between a Pair of Values | Medium | [View](./1855.%20Maximum%20Distance%20Between%20a%20Pair%20of%20Values/) |
 | 1877 | Minimize Maximum Pair Sum in Array | Medium | [View](./1877.%20Minimize%20Maximum%20Pair%20Sum%20in%20Array/) |
+| 1961 | Check If String Is a Prefix of Array | Easy | [View](./1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/) |
 | 2095 | Delete the Middle Node of a Linked List | Medium | [View](./2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List/) |
 | 2130 | Maximum Twin Sum of a Linked List | Medium | [View](./2130.%20Maximum%20Twin%20Sum%20of%20a%20Linked%20List/) |
 | 2472 | Maximum Number of Non-overlapping Palindrome Substrings | Hard | [View](./2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings/) |
