@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 194 | [View](#array) |
+| Array | 195 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 23 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -80,7 +80,7 @@ Both indexes start small and expand naturally.
 | Memoization | 1 | [View](#memoization) |
 | Minimax | 5 | [View](#minimax) |
 | Monotonic Queue | 1 | [View](#monotonic-queue) |
-| Monotonic Stack | 4 | [View](#monotonic-stack) |
+| Monotonic Stack | 5 | [View](#monotonic-stack) |
 | Number Theory | 8 | [View](#number-theory) |
 | Ordered Set | 3 | [View](#ordered-set) |
 | Prefix Sum | 32 | [View](#prefix-sum) |
@@ -95,7 +95,7 @@ Both indexes start small and expand naturally.
 | Sliding Window | 19 | [View](#sliding-window) |
 | Sorting | 50 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
-| Stack | 17 | [View](#stack) |
+| Stack | 18 | [View](#stack) |
 | String | 96 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
@@ -273,6 +273,7 @@ Both indexes start small and expand naturally.
 | 2091 | Removing Minimum and Maximum From Array | Medium | Array / Greedy | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2095 | Delete the Middle Node of a Linked List | Medium | Linked List / Two Pointers | [View](./2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List/) |
 | 2097 | Valid Arrangement of Pairs | Hard | Array / DFS / Graph Theory / Eulerian Circuit / Eulerian Path / Semi-Eulerian Graph | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
+| 2104 | Sum of Subarray Ranges | Medium | Array / Stack / Monotonic Stack | [View](./2104.%20Sum%20of%20Subarray%20Ranges/) |
 | 2124 | Check if All A's Appears Before All B's | Easy | String | [View](./2124.%20Check%20if%20All%20A's%20Appears%20Before%20All%20B's/) |
 | 2126 | Destroying Asteroids | Medium | Greedy / Sorting | [View](./2126.%20Destroying%20Asteroids/) |
 | 2130 | Maximum Twin Sum of a Linked List | Medium | Linked List / Two Pointers | [View](./2130.%20Maximum%20Twin%20Sum%20of%20a%20Linked%20List/) |
@@ -633,6 +634,7 @@ Both indexes start small and expand naturally.
 | 2089 | Find Target Indices After Sorting Array | Easy | [View](./2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/) |
 | 2091 | Removing Minimum and Maximum From Array | Medium | [View](./2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array/) |
 | 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
+| 2104 | Sum of Subarray Ranges | Medium | [View](./2104.%20Sum%20of%20Subarray%20Ranges/) |
 | 2161 | Partition Array According to Given Pivot | Easy | [View](./2161.%20Partition%20Array%20According%20to%20Given%20Pivot/) |
 | 2256 | Minimum Average Difference | Medium | [View](./2256.%20Minimum%20Average%20Difference/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
@@ -1492,6 +1494,7 @@ Both indexes start small and expand naturally.
 |---|--------|------------|---------|
 | 85 | Maximal Rectangle | Hard | [View](./85.%20Maximal%20Rectangle/) |
 | 1081 | Smallest Subsequence of Distinct Characters | Medium | [View](./1081.%20Smallest%20Subsequence%20of%20Distinct%20Characters/) |
+| 2104 | Sum of Subarray Ranges | Medium | [View](./2104.%20Sum%20of%20Subarray%20Ranges/) |
 | 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [View](./3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/) |
 | 3660 | Jump Game IX | Medium | [View](./3660.%20Jump%20Game%20IX/) |
 
@@ -1741,6 +1744,7 @@ Both indexes start small and expand naturally.
 | 1541 | Minimum Insertions to Balance a Parentheses String | Medium | [View](./1541.%20Minimum%20Insertions%20to%20Balance%20a%20Parentheses%20String/) |
 | 1614 | Maximum Nesting Depth of the Parentheses | Easy | [View](./1614.%20Maximum%20Nesting%20Depth%20of%20the%20Parentheses/) |
 | 1653 | Minimum Deletions to Make String Balanced | Medium | [View](./1653.%20Minimum%20Deletions%20to%20Make%20String%20Balanced/) |
+| 2104 | Sum of Subarray Ranges | Medium | [View](./2104.%20Sum%20of%20Subarray%20Ranges/) |
 | 2751 | Robot Collisions | Hard | [View](./2751.%20Robot%20Collisions/) |
 | 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [View](./3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/) |
 | 3561 | Resulting String After Adjacent Removals | Medium | [View](./3561.%20Resulting%20String%20After%20Adjacent%20Removals/) |
