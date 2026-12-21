@@ -50,7 +50,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 64 | [View](#dynamic-programming) |
+| Dynamic Programming | 65 | [View](#dynamic-programming) |
 | Enumeration | 12 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -96,7 +96,7 @@ Both indexes start small and expand naturally.
 | Sorting | 50 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 18 | [View](#stack) |
-| String | 96 | [View](#string) |
+| String | 97 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
@@ -263,6 +263,7 @@ Both indexes start small and expand naturally.
 | 2029 | Stone Game IX | Medium | Array / Math / Greedy / Counting / Game Theory | [View](./2029.%20Stone%20Game%20IX/) |
 | 2033 | Minimum Operations to Make a Uni-Value Grid | Medium | Array / Matrix / Math / Sorting | [View](./2033.%20Minimum%20Operations%20to%20Make%20a%20Uni-Value%20Grid/) |
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | Medium | Linked List | [View](./2058.%20Find%20the%20Minimum%20and%20Maximum%20Number%20of%20Nodes%20Between%20Critical%20Points/) |
+| 2060 | Check if an Original String Exists Given Two Encoded Strings | Hard | String / Dynamic Programming | [View](./2060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings/) |
 | 2069 | Walking Robot Simulation II | Medium | Design / Simulation / Math | [View](./2069.%20Walking%20Robot%20Simulation%20II/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | String / Matrix / Simulation | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
 | 2076 | Process Restricted Friend Requests | Hard | Union-Find / Graph Theory | [View](./2076.%20Process%20Restricted%20Friend%20Requests/) |
@@ -997,6 +998,7 @@ Both indexes start small and expand naturally.
 | 1621 | Number of Sets of K Non-Overlapping Line Segments | Medium | [View](./1621.%20Number%20of%20Sets%20of%20K%20Non-Overlapping%20Line%20Segments/) |
 | 1653 | Minimum Deletions to Make String Balanced | Medium | [View](./1653.%20Minimum%20Deletions%20to%20Make%20String%20Balanced/) |
 | 1872 | Stone Game VIII | Hard | [View](./1872.%20Stone%20Game%20VIII/) |
+| 2060 | Check if an Original String Exists Given Two Encoded Strings | Hard | [View](./2060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings/) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2088 | Count Fertile Pyramids in a Land | Hard | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
@@ -1798,6 +1800,7 @@ Both indexes start small and expand naturally.
 | 1961 | Check If String Is a Prefix of Array | Easy | [View](./1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/) |
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | [View](./1967.%20Number%20of%20Strings%20That%20Appear%20as%20Substrings%20in%20Word/) |
 | 1980 | Find Unique Binary String | Medium | [View](./1980.%20Find%20Unique%20Binary%20String/) |
+| 2060 | Check if an Original String Exists Given Two Encoded Strings | Hard | [View](./2060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings/) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [View](./2075.%20Decode%20the%20Slanted%20Ciphertext/) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2124 | Check if All A's Appears Before All B's | Easy | [View](./2124.%20Check%20if%20All%20A's%20Appears%20Before%20All%20B's/) |
