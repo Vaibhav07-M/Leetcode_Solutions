@@ -44,7 +44,7 @@ Both indexes start small and expand naturally.
 | Bracket Sequences | 12 | [View](#bracket-sequences) |
 | Combinatorics | 6 | [View](#combinatorics) |
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
-| Counting | 15 | [View](#counting) |
+| Counting | 16 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
 | DFS | 21 | [View](#dfs) |
 | Design | 4 | [View](#design) |
@@ -62,11 +62,11 @@ Both indexes start small and expand naturally.
 | Graph | 17 | [View](#graph) |
 | Graph Theory | 4 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
-| Greedy | 59 | [View](#greedy) |
+| Greedy | 60 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 52 | [View](#hash-table) |
+| Hash Table | 53 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
@@ -93,10 +93,10 @@ Both indexes start small and expand naturally.
 | Shortest Path | 6 | [View](#shortest-path) |
 | Simulation | 34 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
-| Sorting | 50 | [View](#sorting) |
+| Sorting | 51 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 18 | [View](#stack) |
-| String | 97 | [View](#string) |
+| String | 98 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
@@ -392,6 +392,7 @@ Both indexes start small and expand naturally.
 | 3532 | Path Existence Queries in a Graph I | Medium | Union Find / Graph | [View](./3532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I/) |
 | 3534 | Path Existence Queries in a Graph II | Hard | Graph / Binary Lifting / Sorting | [View](./3534.%20Path%20Existence%20Queries%20in%20a%20Graph%20II/) |
 | 3536 | Maximum Product of Two Digits | Easy | Math / Enumeration | [View](./3536.%20Maximum%20Product%20of%20Two%20Digits/) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | Hash Table / String / Greedy / Sorting / Counting | [View](./3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/) |
 | 3546 | Equal Sum Grid Partition I | Medium | Array / Matrix / Prefix Sum | [View](./3546.%20Equal%20Sum%20Grid%20Partition%20I/) |
 | 3548 | Equal Sum Grid Partition II | Hard | Array / Hash Table / Matrix / Prefix Sum | [View](./3548.%20Equal%20Sum%20Grid%20Partition%20II/) |
 | 3550 | Smallest Index With Digit Sum Equal to Index | Easy | Array / Math | [View](./3550.%20Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index/) |
@@ -910,6 +911,7 @@ Both indexes start small and expand naturally.
 | 3121 | Count the Number of Special Characters II | Medium | [View](./3121.%20Count%20the%20Number%20of%20Special%20Characters%20II/) |
 | 3517 | Smallest Palindromic Rearrangement I | Medium | [View](./3517.%20Smallest%20Palindromic%20Rearrangement%20I/) |
 | 3518 | Smallest Palindromic Rearrangement II | Hard | [View](./3518.%20Smallest%20Palindromic%20Rearrangement%20II/) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | [View](./3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/) |
 | 3713 | Longest Balanced Substring I | Medium | [View](./3713.%20Longest%20Balanced%20Substring%20I/) |
 | 3720 | Lexicographically Smallest Permutation Greater Than Target | Medium | [View](./3720.%20Lexicographically%20Smallest%20Permutation%20Greater%20Than%20Target/) |
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | [View](./3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I/) |
@@ -1189,6 +1191,7 @@ Both indexes start small and expand naturally.
 | 3510 | Minimum Pair Removal to Sort Array II | Hard | [View](./3510.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20II/) |
 | 3517 | Smallest Palindromic Rearrangement I | Medium | [View](./3517.%20Smallest%20Palindromic%20Rearrangement%20I/) |
 | 3518 | Smallest Palindromic Rearrangement II | Hard | [View](./3518.%20Smallest%20Palindromic%20Rearrangement%20II/) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | [View](./3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/) |
 | 3600 | Maximize Spanning Tree Stability with Upgrades | Hard | [View](./3600.%20Maximize%20Spanning%20Tree%20Stability%20with%20Upgrades/) |
 | 3614 | Process String with Special Operations II | Hard | [View](./3614.%20Process%20String%20with%20Special%20Operations%20II/) |
 | 3633 | Earliest Finish Time for Land and Water Rides I | Easy | [View](./3633.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20I/) |
@@ -1259,6 +1262,7 @@ Both indexes start small and expand naturally.
 | 3488 | Closest Equal Element Queries | Medium | [View](./3488.%20Closest%20Equal%20Element%20Queries/) |
 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | [View](./3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/) |
 | 3517 | Smallest Palindromic Rearrangement I | Medium | [View](./3517.%20Smallest%20Palindromic%20Rearrangement%20I/) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | [View](./3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/) |
 | 3548 | Equal Sum Grid Partition II | Hard | [View](./3548.%20Equal%20Sum%20Grid%20Partition%20II/) |
 | 3551 | Minimum Swaps to Sort by Digit Sum | Medium | [View](./3551.%20Minimum%20Swaps%20to%20Sort%20by%20Digit%20Sum/) |
 | 3568 | Minimum Moves to Clean the Classroom | Medium | [View](./3568.%20Minimum%20Moves%20to%20Clean%20the%20Classroom/) |
@@ -1713,6 +1717,7 @@ Both indexes start small and expand naturally.
 | 3454 | Separate Squares II | Hard | [View](./3454.%20Separate%20Squares%20II/) |
 | 3464 | Maximize the Distance Between Points on a Square | Hard | [View](./3464.%20Maximize%20the%20Distance%20Between%20Points%20on%20a%20Square/) |
 | 3534 | Path Existence Queries in a Graph II | Hard | [View](./3534.%20Path%20Existence%20Queries%20in%20a%20Graph%20II/) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | [View](./3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/) |
 | 3551 | Minimum Swaps to Sort by Digit Sum | Medium | [View](./3551.%20Minimum%20Swaps%20to%20Sort%20by%20Digit%20Sum/) |
 | 3567 | Minimum Absolute Difference in Sliding Submatrix | Medium | [View](./3567.%20Minimum%20Absolute%20Difference%20in%20Sliding%20Submatrix/) |
 | 3634 | Minimum Removals to Balance Array | Medium | [View](./3634.%20Minimum%20Removals%20to%20Balance%20Array/) |
@@ -1835,6 +1840,7 @@ Both indexes start small and expand naturally.
 | 3501 | Maximize Active Section with Trade II | Hard | [View](./3501.%20Maximize%20Active%20Section%20with%20Trade%20II/) |
 | 3517 | Smallest Palindromic Rearrangement I | Medium | [View](./3517.%20Smallest%20Palindromic%20Rearrangement%20I/) |
 | 3518 | Smallest Palindromic Rearrangement II | Hard | [View](./3518.%20Smallest%20Palindromic%20Rearrangement%20II/) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | [View](./3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/) |
 | 3561 | Resulting String After Adjacent Removals | Medium | [View](./3561.%20Resulting%20String%20After%20Adjacent%20Removals/) |
 | 3612 | Process String with Special Operations I | Medium | [View](./3612.%20Process%20String%20with%20Special%20Operations%20I/) |
 | 3614 | Process String with Special Operations II | Hard | [View](./3614.%20Process%20String%20with%20Special%20Operations%20II/) |S
