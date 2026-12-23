@@ -50,7 +50,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 65 | [View](#dynamic-programming) |
+| Dynamic Programming | 66 | [View](#dynamic-programming) |
 | Enumeration | 12 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -66,7 +66,7 @@ Both indexes start small and expand naturally.
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 53 | [View](#hash-table) |
+| Hash Table | 54 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
@@ -96,7 +96,7 @@ Both indexes start small and expand naturally.
 | Sorting | 51 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 18 | [View](#stack) |
-| String | 98 | [View](#string) |
+| String | 99 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
@@ -284,6 +284,7 @@ Both indexes start small and expand naturally.
 | 2213 | Longest Substring of One Repeating Character | Hard | Segment Tree | [View](./2213.%20Longest%20Substring%20of%20One%20Repeating%20Character/) |
 | 2243 | Calculate Digit Sum of a String | Easy | String / Simulation | [View](./2243.%20Calculate%20Digit%20Sum%20of%20a%20String/) |
 | 2256 | Minimum Average Difference | Medium | Array / Prefix Sum | [View](./2256.%20Minimum%20Average%20Difference/) |
+| 2262 | Total Appeal of A String | Hard | Hash Table / String / Dynamic Programming | [View](./2262.%20Total%20Appeal%20of%20A%20String/) |
 | 2265 | Count Nodes Equal to Average of Subtree | Medium | Tree / DFS / Binary Tree | [View](./2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | Array / Dynamic Programming / Matrix / Bracket Sequences | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2295 | Replace Elements in an Array | Medium | Array / Hash Table / Simulation | [View](./2295.%20Replace%20Elements%20in%20an%20Array/) |
@@ -1003,6 +1004,7 @@ Both indexes start small and expand naturally.
 | 2060 | Check if an Original String Exists Given Two Encoded Strings | Hard | [View](./2060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings/) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2088 | Count Fertile Pyramids in a Land | Hard | [View](./2088.%20Count%20Fertile%20Pyramids%20in%20a%20Land/) |
+| 2262 | Total Appeal of A String | Hard | [View](./2262.%20Total%20Appeal%20of%20A%20String/) |
 | 2267 |  Check if There Is a Valid Parentheses String Path | Hard | [View](./2267.%20%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/) |
 | 2463 | Minimum Total Distance Traveled | Hard | [View](./2463.%20Minimum%20Total%20Distance%20Traveled/) |
 | 2472 | Maximum Number of Non-overlapping Palindrome Substrings | Hard | [View](./2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings/) |
@@ -1241,6 +1243,7 @@ Both indexes start small and expand naturally.
 | 1658 | Minimum Operations to Reduce X to Zero | Medium | [View](./1658.%20Minimum%20Operations%20to%20Reduce%20X%20to%20Zero/) |
 | 1807 | Evaluate the Bracket Pairs of a String | Medium | [View](./1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/) |
 | 2196 | Create Binary Tree From Descriptions | Medium | [View](./2196.%20Create%20Binary%20Tree%20From%20Descriptions/) |
+| 2262 | Total Appeal of A String | Hard | [View](./2262.%20Total%20Appeal%20of%20A%20String/) |
 | 2295 | Replace Elements in an Array | Medium | [View](./2295.%20Replace%20Elements%20in%20an%20Array/) |
 | 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2615 | Sum of Distances | Medium | [View](./2615.%20Sum%20of%20Distances/) |
@@ -1810,6 +1813,7 @@ Both indexes start small and expand naturally.
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [View](./2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/) |
 | 2124 | Check if All A's Appears Before All B's | Easy | [View](./2124.%20Check%20if%20All%20A's%20Appears%20Before%20All%20B's/) |
 | 2243 | Calculate Digit Sum of a String | Easy | [View](./2243.%20Calculate%20Digit%20Sum%20of%20a%20String/) |
+| 2262 | Total Appeal of A String | Hard | [View](./2262.%20Total%20Appeal%20of%20A%20String/) |
 | 2301 | Match Substring After Replacement | Hard | [View](./2301.%20Match%20Substring%20After%20Replacement/) |
 | 2409 | Count Days Spent Together | Easy | [View](./2409.%20Count%20Days%20Spent%20Together/) |
 | 2452 | Words Within Two Edits of Dictionary | Medium | [View](./2452.%20Words%20Within%20Two%20Edits%20of%20Dictionary/) |
