@@ -42,6 +42,7 @@ Both indexes start small and expand naturally.
 | Binary Tree | 9 | [View](#binary-tree) |
 | Bit Manipulation | 23 | [View](#bit-manipulation) |
 | Bracket Sequences | 12 | [View](#bracket-sequences) |
+| Brainteaser | 1 | [View](#brainteaser) |
 | Combinatorics | 6 | [View](#combinatorics) |
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 16 | [View](#counting) |
@@ -74,7 +75,7 @@ Both indexes start small and expand naturally.
 | Li Chao Tree | 1 | [View](#li-chao-tree) |
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
-| Math | 87 | [View](#math) |
+| Math | 88 | [View](#math) |
 | Matrix | 47 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
@@ -130,6 +131,7 @@ Both indexes start small and expand naturally.
 | 154 | Find Minimum in Rotated Sorted Array II | Hard | Array / Binary Search | [View](./154.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II/) |
 | 190 | Reverse Bits | Easy | Divide and Conquer / Bit Manipulation | [View](./190.%20Reverse%20Bits/) |
 | 301 | Remove Invalid Parentheses | Hard | String / Backtracking / BFS | [View](./301.%20Remove%20Invalid%20Parentheses/) |
+| 319 | Bulb Switcher | Medium | Math / Brainteaser | [View](./319.%20Bulb%20Switcher/) |
 | 396 | Rotate Function | Medium | Array / Math / Dynamic Programming | [View](./396.%20Rotate%20Function/) |
 | 401 | Binary Watch | Easy | Backtracking / Bit Manipulation | [View](./401.%20Binary%20Watch/) |
 | 453 | Minimum Moves to Equal Array Elements | Medium | Array / Math | [View](./453.%20Minimum%20Moves%20to%20Equal%20Array%20Elements/) |
@@ -554,6 +556,11 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 3841 | Palindromic Path Queries in a Tree | Hard | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
+
+### Brainteaser
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 319 | Bulb Switcher | Medium | [View](./319.%20Bulb%20Switcher/) |
 
 
 ## By Category
@@ -1340,6 +1347,7 @@ Both indexes start small and expand naturally.
 | 48 | Rotate Image | Medium | [View](./48.%20Rotate%20Image/) |
 | 66 | Plus One | Easy | [View](./66.%20Plus%20One/) |
 | 67 | Add Binary | Easy | [View](./67.%20Add%20Binary/) |
+| 319 | Bulb Switcher | Medium | [View](./319.%20Bulb%20Switcher/) |
 | 396 | Rotate Function | Medium | [View](./396.%20Rotate%20Function/) |
 | 453 | Minimum Moves to Equal Array Elements | Medium | [View](./453.%20Minimum%20Moves%20to%20Equal%20Array%20Elements/) |
 | 462 | Minimum Moves to Equal Array Elements II | Medium | [View](./462.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20II/) |
