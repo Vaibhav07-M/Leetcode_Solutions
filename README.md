@@ -34,20 +34,20 @@ Both indexes start small and expand naturally.
 |----------|--------------------|------|
 | Array | 195 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
-| BFS | 23 | [View](#bfs) |
+| BFS | 24 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
 | Binary Lifting | 1 | [View](#binary-lifting) |
 | Binary Search | 30 | [View](#binary-search) |
 | Binary Search Tree | 2 | [View](#binary-search-tree) |
 | Binary Tree | 9 | [View](#binary-tree) |
-| Bit Manipulation | 23 | [View](#bit-manipulation) |
+| Bit Manipulation | 24 | [View](#bit-manipulation) |
 | Bracket Sequences | 12 | [View](#bracket-sequences) |
 | Brainteaser | 1 | [View](#brainteaser) |
 | Combinatorics | 6 | [View](#combinatorics) |
 | Coordinate Compression | 2 | [View](#coordinate-compression) |
 | Counting | 16 | [View](#counting) |
 | Data Stream | 1 | [View](#data-stream) |
-| DFS | 21 | [View](#dfs) |
+| DFS | 22 | [View](#dfs) |
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
@@ -75,7 +75,7 @@ Both indexes start small and expand naturally.
 | Li Chao Tree | 1 | [View](#li-chao-tree) |
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
-| Math | 88 | [View](#math) |
+| Math | 89 | [View](#math) |
 | Matrix | 47 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
@@ -139,6 +139,7 @@ Both indexes start small and expand naturally.
 | 486 | Predict the Winner | Medium | Dynamic Programming / Game Theory / Minimax | [View](./486.%20Predict%20the%20Winner/) |
 | 628 | Maximum Product of Three Numbers | Easy | Array / Sorting / Greedy / Math | [View](./628.%20Maximum%20Product%20of%20Three%20Numbers/) |
 | 657 | Robot Return to Origin | Easy | String / Simulation | [View](./657.%20Robot%20Return%20to%20Origin/) |
+| 672 | Bulb Switcher II | Medium | Math / Bit Manipulation / DFS / BFS | [View](./672.%20Bulb%20Switcher%20II/) |
 | 678 | Valid Parenthesis String | Medium | String / Dynamic Programming / Stack / Greedy / Bracket Sequences | [View](./678.%20Valid%20Parenthesis%20String/) |
 | 693 | Binary Number with Alternating Bits | Easy | Bit Manipulation | [View](./693.%20Binary%20Number%20with%20Alternating%20Bits/) |
 | 696 | Count Binary Substrings | Easy | String / Two Pointers | [View](./696.%20Count%20Binary%20Substrings/) |
@@ -781,6 +782,7 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 301 | Remove Invalid Parentheses | Hard | [View](./301.%20Remove%20Invalid%20Parentheses/) |
+| 672 | Bulb Switcher II | Medium | [View](./672.%20Bulb%20Switcher%20II/) |
 | 1096 | Brace Expansion II | Hard | [View](./1096.%20Brace%20Expansion%20II/) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [View](./1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree/) |
 | 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
@@ -867,6 +869,7 @@ Both indexes start small and expand naturally.
 | 67 | Add Binary | Easy | [View](./67.%20Add%20Binary/) |
 | 190 | Reverse Bits | Easy | [View](./190.%20Reverse%20Bits/) |
 | 401 | Binary Watch | Easy | [View](./401.%20Binary%20Watch/) |
+| 672 | Bulb Switcher II | Medium | [View](./672.%20Bulb%20Switcher%20II/) |
 | 693 | Binary Number with Alternating Bits | Easy | [View](./693.%20Binary%20Number%20with%20Alternating%20Bits/) |
 | 756 | Pyramid Transition Matrix | Medium | [View](./756.%20Pyramid%20Transition%20Matrix/) |
 | 762 | Prime Number of Set Bits in Binary Representation | Easy | [View](./762.%20Prime%20Number%20of%20Set%20Bits%20in%20Binary%20Representation/) |
@@ -934,6 +937,7 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 110 | Balanced Binary Tree | Easy | [View](./110.%20Balanced%20Binary%20Tree/) |
+| 672 | Bulb Switcher II | Medium | [View](./672.%20Bulb%20Switcher%20II/) |
 | 865 | Smallest Subtree with all the Deepest Nodes | Medium | [View](./865.%20Smallest%20Subtree%20with%20all%20the%20Deepest%20Nodes/) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [View](./1022.%20Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers/) |
 | 1202 | Smallest String With Swaps | Medium | [View](./1202.%20Smallest%20String%20With%20Swaps/) |
@@ -1352,6 +1356,7 @@ Both indexes start small and expand naturally.
 | 453 | Minimum Moves to Equal Array Elements | Medium | [View](./453.%20Minimum%20Moves%20to%20Equal%20Array%20Elements/) |
 | 462 | Minimum Moves to Equal Array Elements II | Medium | [View](./462.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20II/) |
 | 628 | Maximum Product of Three Numbers | Easy | [View](./628.%20Maximum%20Product%20of%20Three%20Numbers/) |
+| 672 | Bulb Switcher II | Medium | [View](./672.%20Bulb%20Switcher%20II/) |
 | 762 | Prime Number of Set Bits in Binary Representation | Easy | [View](./762.%20Prime%20Number%20of%20Set%20Bits%20in%20Binary%20Representation/) |
 | 788 | Rotated Digits | Medium | [View](./788.%20Rotated%20Digits/) |
 | 799 | Champagne Tower | Medium | [View](./799.%20Champagne%20Tower/) |
