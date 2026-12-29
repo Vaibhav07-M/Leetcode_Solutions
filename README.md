@@ -75,7 +75,7 @@ Both indexes start small and expand naturally.
 | Li Chao Tree | 1 | [View](#li-chao-tree) |
 | Line Sweep | 1 | [View](#line-sweep) |
 | Linked List | 4 | [View](#linked-list) |
-| Math | 89 | [View](#math) |
+| Math | 90 | [View](#math) |
 | Matrix | 47 | [View](#matrix) |
 | Matrix Exponentiation | 1 | [View](#matrix-exponentiation) |
 | Memoization | 1 | [View](#memoization) |
@@ -92,12 +92,12 @@ Both indexes start small and expand naturally.
 | Segment Tree | 9 | [View](#segment-tree) |
 | Semi-Eulerian Graph | 1 | [View](#semi-eulerian-graph) |
 | Shortest Path | 6 | [View](#shortest-path) |
-| Simulation | 34 | [View](#simulation) |
+| Simulation | 35 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
 | Sorting | 51 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 18 | [View](#stack) |
-| String | 99 | [View](#string) |
+| String | 100 | [View](#string) |
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
@@ -472,6 +472,7 @@ Both indexes start small and expand naturally.
 | 3882 | Minimum XOR Path in a Grid | Medium | Array / Dynamic Programming / Bit Manipulation / Matrix | [View](./3882.%20Minimum%20XOR%20Path%20in%20a%20Grid/) |
 | 3884 | First Matching Character From Both Ends | Easy | Two Pointers / String | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
 | 3886 | Sum of Sortable Integers | Hard | Array / Math / Sorting / Enumeration | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
+| 3894 | Traffic Signal Color | Easy | Math / String / Simulation | [View](./3894.%20Traffic%20Signal%20Color/) |
 | 3903 | Smallest Stable Index I | Easy | Array / Prefix Sum | [View](./3903.%20Smallest%20Stable%20Index%20I/) |
 | 3904 | Smallest Stable Index II | Medium | Array / Prefix Sum | [View](./3904.%20Smallest%20Stable%20Index%20II/) |
 | 3934 | Smallest Unique Subarray | Hard | Array / Hash Table / Binary Search / Rolling Hash / Suffix Array / Hash Function | [View](./3934.%20Smallest%20Unique%20Subarray/) |
@@ -1436,6 +1437,7 @@ Both indexes start small and expand naturally.
 | 3875 | Construct Uniform Parity Array I | Easy | [View](./3875.%20Construct%20Uniform%20Parity%20Array%20I/) |
 | 3876 | Construct Uniform Parity Array II | Medium | [View](./3876.%20Construct%20Uniform%20Parity%20Array%20II/) |
 | 3886 | Sum of Sortable Integers | Hard | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
+| 3894 | Traffic Signal Color | Easy | [View](./3894.%20Traffic%20Signal%20Color/) |
 
 ### Matrix
 | # | Title | Difficulty | Solution |
@@ -1667,6 +1669,7 @@ Both indexes start small and expand naturally.
 | 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [View](./3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/) |
 | 3653 | XOR After Range Multiplication Queries I | Medium | [View](./3653.%20XOR%20After%20Range%20Multiplication%20Queries%20I/) |
 | 3655 | XOR After Range Multiplication Queries II | Hard | [View](./3655.%20XOR%20After%20Range%20Multiplication%20Queries%20II/) |
+| 3894 | Traffic Signal Color | Easy | [View](./3894.%20Traffic%20Signal%20Color/) |
 
 ### Sliding Window
 | # | Title | Difficulty | Solution |
@@ -1872,6 +1875,7 @@ Both indexes start small and expand naturally.
 | 3841 | Palindromic Path Queries in a Tree | Hard | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
 | 3863 | Minimum Operations to Sort a String | Medium | [View](./3863.%20Minimum%20Operations%20to%20Sort%20a%20String/) |
 | 3884 | First Matching Character From Both Ends | Easy | [View](./3884.%20First%20Matching%20Character%20From%20Both%20Ends/) |
+| 3894 | Traffic Signal Color | Easy | [View](./3894.%20Traffic%20Signal%20Color/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
 | 3983 | Subsequence After One Replacement | Medium | [View](./3983.%20Subsequence%20After%20One%20Replacement/) |
 ### String Matching
