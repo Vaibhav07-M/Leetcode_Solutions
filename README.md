@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 195 | [View](#array) |
+| Array | 196 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 24 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -84,7 +84,7 @@ Both indexes start small and expand naturally.
 | Monotonic Stack | 5 | [View](#monotonic-stack) |
 | Number Theory | 8 | [View](#number-theory) |
 | Ordered Set | 3 | [View](#ordered-set) |
-| Prefix Sum | 32 | [View](#prefix-sum) |
+| Prefix Sum | 33 | [View](#prefix-sum) |
 | Queue | 1 | [View](#queue) |
 | Recursion | 3 | [View](#recursion) |
 | Rolling Hash | 2 | [View](#rolling-hash) |
@@ -480,6 +480,7 @@ Both indexes start small and expand naturally.
 | 3946 | Maximum Number of Items From Sale I | Medium | Array / Dynamic Programming / Greedy | [View](./3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I/) |
 | 3947 | Maximum Number of Items From Sale II | Medium | Array / Greedy / Sorting / Heap (Priority Queue) | [View](./3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/) |
 | 3963 | Create Grid With Exactly One Path | Easy |  | [View](./3963.%20Create%20Grid%20With%20Exactly%20One%20Path/) |
+| 3964 | Minimum Lights to Illuminate a Road | Medium | Array / Prefix Sum | [View](./3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | String / Graph Theory / Heap (Priority Queue) / Shortest Path | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
 | 3983 | Subsequence After One Replacement | Medium | Two Pointers / String | [View](./3983.%20Subsequence%20After%20One%20Replacement/) |
 
@@ -767,6 +768,7 @@ Both indexes start small and expand naturally.
 | 3942 | Minimum Operations to Sort a Permutation | Medium | [View](./3942.%20Minimum%20Operations%20to%20Sort%20a%20Permutation/) |
 | 3946 | Maximum Number of Items From Sale I | Medium | [View](./3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I/) |
 | 3947 | Maximum Number of Items From Sale II | Medium | [View](./3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/) |
+| 3964 | Minimum Lights to Illuminate a Road | Medium | [View](./3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road/) |
 
 ### Backtracking
 | # | Title | Difficulty | Solution |
@@ -1576,6 +1578,7 @@ Both indexes start small and expand naturally.
 | 3756 | Concatenate Non-Zero Digits and Multiply by Sum II | Medium | String / Prefix Sum / Binary Search | [View](./3756.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20II/) |
 | 3903 | Smallest Stable Index I | Easy | [View](./3903.%20Smallest%20Stable%20Index%20I/) |
 | 3904 | Smallest Stable Index II | Medium | [View](./3904.%20Smallest%20Stable%20Index%20II/) |
+| 3964 | Minimum Lights to Illuminate a Road | Medium | [View](./3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road/) |
 ### Queue
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
