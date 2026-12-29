@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 197 | [View](#array) |
+| Array | 198 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 24 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -40,7 +40,8 @@ Both indexes start small and expand naturally.
 | Binary Search | 30 | [View](#binary-search) |
 | Binary Search Tree | 2 | [View](#binary-search-tree) |
 | Binary Tree | 9 | [View](#binary-tree) |
-| Bit Manipulation | 24 | [View](#bit-manipulation) |
+| Bit Manipulation | 25 | [View](#bit-manipulation) |
+| Bitmask | 1 | [View](#bitmask) |
 | Bracket Sequences | 12 | [View](#bracket-sequences) |
 | Brainteaser | 1 | [View](#brainteaser) |
 | Combinatorics | 6 | [View](#combinatorics) |
@@ -51,7 +52,7 @@ Both indexes start small and expand naturally.
 | Design | 4 | [View](#design) |
 | Directed Acyclic Graph | 1 | [View](#directed-acyclic-graph) |
 | Divide and Conquer | 5 | [View](#divide-and-conquer) |
-| Dynamic Programming | 66 | [View](#dynamic-programming) |
+| Dynamic Programming | 67 | [View](#dynamic-programming) |
 | Enumeration | 12 | [View](#enumeration) |
 | Euclidean Algorithm | 1 | [View](#euclidean-algorithm) |
 | Eulerian Circuit | 1 | [View](#eulerian-circuit) |
@@ -61,7 +62,7 @@ Both indexes start small and expand naturally.
 | GCD | 5 | [View](#gcd) |
 | Geometry | 8 | [View](#geometry) |
 | Graph | 17 | [View](#graph) |
-| Graph Theory | 4 | [View](#graph-theory) |
+| Graph Theory | 5 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
 | Greedy | 60 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
@@ -101,7 +102,7 @@ Both indexes start small and expand naturally.
 | String Matching | 1 | [View](#string-matching) |
 | Suffix | 1 | [View](#suffix) |
 | Suffix Array | 1 | [View](#suffix-array) |
-| Topological Sort | 2 | [View](#topological-sort) |
+| Topological Sort | 3 | [View](#topological-sort) |
 | Trie | 3 | [View](#trie) |
 | Tree | 13 | [View](#tree) |
 | Two Pointers | 18 | [View](#two-pointers) |
@@ -393,6 +394,7 @@ Both indexes start small and expand naturally.
 | 3518 | Smallest Palindromic Rearrangement II | Hard | String / Greedy / Combinatorics / Math / Counting / Backtracking | [View](./3518.%20Smallest%20Palindromic%20Rearrangement%20II/) |
 | 3524 | Find X Value of Array I | Medium | Array / Math / Dynamic Programming | [View](./3524.%20Find%20X%20Value%20of%20Array%20I/) |
 | 3525 | Find X Value of Array II | Hard | Array / Math / Segment Tree | [View](./3525.%20Find%20X%20Value%20of%20Array%20II/) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | Array / Dynamic Programming / Bit Manipulation / Graph Theory / Topological Sort / Bitmask | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 3532 | Path Existence Queries in a Graph I | Medium | Union Find / Graph | [View](./3532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I/) |
 | 3534 | Path Existence Queries in a Graph II | Hard | Graph / Binary Lifting / Sorting | [View](./3534.%20Path%20Existence%20Queries%20in%20a%20Graph%20II/) |
 | 3536 | Maximum Product of Two Digits | Easy | Math / Enumeration | [View](./3536.%20Maximum%20Product%20of%20Two%20Digits/) |
@@ -566,6 +568,11 @@ Both indexes start small and expand naturally.
 |---|--------|------------|---------|
 | 319 | Bulb Switcher | Medium | [View](./319.%20Bulb%20Switcher/) |
 
+### Bitmask
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
+
 
 ## By Category
 
@@ -716,6 +723,7 @@ Both indexes start small and expand naturally.
 | 3510 | Minimum Pair Removal to Sort Array II | Hard | [View](./3510.%20Minimum%20Pair%20Removal%20to%20Sort%20Array%20II/) |
 | 3524 | Find X Value of Array I | Medium | [View](./3524.%20Find%20X%20Value%20of%20Array%20I/) |
 | 3525 | Find X Value of Array II | Hard | [View](./3525.%20Find%20X%20Value%20of%20Array%20II/) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 3546 | Equal Sum Grid Partition I | Medium | [View](./3546.%20Equal%20Sum%20Grid%20Partition%20I/) |
 | 3548 | Equal Sum Grid Partition II | Hard | [View](./3548.%20Equal%20Sum%20Grid%20Partition%20II/) |
 | 3550 | Smallest Index With Digit Sum Equal to Index | Easy | [View](./3550.%20Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index/) |
@@ -891,6 +899,7 @@ Both indexes start small and expand naturally.
 | 3315 | Construct the Minimum Bitwise Array II | Medium | [View](./3315.%20Construct%20the%20Minimum%20Bitwise%20Array%20II/) |
 | 3513 | Number of Unique XOR Triplets I | Medium | [View](./3513.%20Number%20of%20Unique%20XOR%20Triplets%20I/) |
 | 3514 | Number of Unique XOR Triplets II | Medium | [View](./3514.%20Number%20of%20Unique%20XOR%20Triplets%20II/) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 3568 | Minimum Moves to Clean the Classroom | Medium | [View](./3568.%20Minimum%20Moves%20to%20Clean%20the%20Classroom/) |
 | 3644 | Maximum K to Sort a Permutation | Medium | [View](./3644.%20Maximum%20K%20to%20Sort%20a%20Permutation/) |
 | 3702 | Longest Subsequence With Non-Zero Bitwise XOR | Medium | [View](./3702.%20Longest%20Subsequence%20With%20Non-Zero%20Bitwise%20XOR/) |
@@ -1039,6 +1048,7 @@ Both indexes start small and expand naturally.
 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | [View](./3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/) |
 | 3514 | Number of Unique XOR Triplets II | Medium | [View](./3514.%20Number%20of%20Unique%20XOR%20Triplets%20II/) |
 | 3524 | Find X Value of Array I | Medium | [View](./3524.%20Find%20X%20Value%20of%20Array%20I/) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 3620 | Network Recovery Pathways | Hard | [View](./3620.%20Network%20Recovery%20Pathways/) |
 | 3640 | Trionic Array II | Hard | [View](./3640.%20Trionic%20Array%20II/) |
 | 3650 | Minimum Cost Path with Edge Reversals | Medium | [View](./3650.%20Minimum%20Cost%20Path%20with%20Edge%20Reversals/) |
@@ -1148,6 +1158,7 @@ Both indexes start small and expand naturally.
 ### Graph Theory
 | # | Title | Difficulty | Solution |
 ### Greatest Common Divisor
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
 | # | Title | Difficulty | Solution |
@@ -1906,6 +1917,7 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 3620 | Network Recovery Pathways | Hard | [View](./3620.%20Network%20Recovery%20Pathways/) |
 
 ### Tree
