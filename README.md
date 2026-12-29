@@ -32,7 +32,7 @@ Both indexes start small and expand naturally.
 
 | Category | Number of Problems | Link |
 |----------|--------------------|------|
-| Array | 196 | [View](#array) |
+| Array | 197 | [View](#array) |
 | Backtracking | 7 | [View](#backtracking) |
 | BFS | 24 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
@@ -67,7 +67,7 @@ Both indexes start small and expand naturally.
 | Hash Function | 1 | [View](#hash-function) |
 | Hash Map | 1 | [View](#hash-map) |
 | Hash Set | 1 | [View](#hash-set) |
-| Hash Table | 54 | [View](#hash-table) |
+| Hash Table | 55 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
@@ -92,9 +92,9 @@ Both indexes start small and expand naturally.
 | Segment Tree | 9 | [View](#segment-tree) |
 | Semi-Eulerian Graph | 1 | [View](#semi-eulerian-graph) |
 | Shortest Path | 6 | [View](#shortest-path) |
-| Simulation | 35 | [View](#simulation) |
+| Simulation | 36 | [View](#simulation) |
 | Sliding Window | 19 | [View](#sliding-window) |
-| Sorting | 51 | [View](#sorting) |
+| Sorting | 52 | [View](#sorting) |
 | Square Root Decomposition | 1 | [View](#square-root-decomposition) |
 | Stack | 18 | [View](#stack) |
 | String | 100 | [View](#string) |
@@ -462,6 +462,7 @@ Both indexes start small and expand naturally.
 | 3789 | Minimum Cost to Acquire Required Items | Medium | Math / Greedy | [View](./3789.%20Minimum%20Cost%20to%20Acquire%20Required%20Items/) |
 | 3838 | Weighted Word Mapping | Easy | Array / String / Math | [View](./3838.%20Weighted%20Word%20Mapping/) |
 | 3841 | Palindromic Path Queries in a Tree | Hard | Array / String / Divide and Conquer / Bit Manipulation / Tree / DFS / Binary Indexed Tree / Segment Tree | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
+| 3842 | Toggle Light Bulbs | Easy | Array / Hash Table / Sorting / Simulation | [View](./3842.%20Toggle%20Light%20Bulbs/) |
 | 3863 | Minimum Operations to Sort a String | Medium | String | [View](./3863.%20Minimum%20Operations%20to%20Sort%20a%20String/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | Array / Math / Number Theory / GCD / Sorting / Two Pointers | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
 | 3870 | Count Commas in Range | Easy | Math | [View](./3870.%20Count%20Commas%20in%20Range/) |
@@ -756,6 +757,7 @@ Both indexes start small and expand naturally.
 | 3761 | Minimum Absolute Distance Between Mirror Pairs | Medium | [View](./3761.%20Minimum%20Absolute%20Distance%20Between%20Mirror%20Pairs/) |
 | 3838 | Weighted Word Mapping | Easy | [View](./3838.%20Weighted%20Word%20Mapping/) |
 | 3841 | Palindromic Path Queries in a Tree | Hard | [View](./3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree/) |
+| 3842 | Toggle Light Bulbs | Easy | [View](./3842.%20Toggle%20Light%20Bulbs/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
 | 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | [View](./3872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element/) |
 | 3875 | Construct Uniform Parity Array I | Easy | [View](./3875.%20Construct%20Uniform%20Parity%20Array%20I/) |
@@ -1292,6 +1294,7 @@ Both indexes start small and expand naturally.
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | [View](./3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I/) |
 | 3741 | Minimum Distance Between Three Equal Elements II | Medium | [View](./3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II/) |
 | 3761 | Minimum Absolute Distance Between Mirror Pairs | Medium | [View](./3761.%20Minimum%20Absolute%20Distance%20Between%20Mirror%20Pairs/) |
+| 3842 | Toggle Light Bulbs | Easy | [View](./3842.%20Toggle%20Light%20Bulbs/) |
 | 3934 | Smallest Unique Subarray | Hard | [View](./3934.%20Smallest%20Unique%20Subarray/) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [View](./3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/) |
 
@@ -1672,6 +1675,7 @@ Both indexes start small and expand naturally.
 | 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [View](./3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/) |
 | 3653 | XOR After Range Multiplication Queries I | Medium | [View](./3653.%20XOR%20After%20Range%20Multiplication%20Queries%20I/) |
 | 3655 | XOR After Range Multiplication Queries II | Hard | [View](./3655.%20XOR%20After%20Range%20Multiplication%20Queries%20II/) |
+| 3842 | Toggle Light Bulbs | Easy | [View](./3842.%20Toggle%20Light%20Bulbs/) |
 | 3894 | Traffic Signal Color | Easy | [View](./3894.%20Traffic%20Signal%20Color/) |
 
 ### Sliding Window
@@ -1747,6 +1751,7 @@ Both indexes start small and expand naturally.
 | 3661 | Maximum Walls Destroyed by Robots | Hard | [View](./3661.%20Maximum%20Walls%20Destroyed%20by%20Robots/) |
 | 3727 | Maximum Alternating Sum of Squares | Medium | [View](./3727.%20Maximum%20Alternating%20Sum%20of%20Squares/) |
 | 3732 | Maximum Product of Three Elements After One Replacement | Medium | [View](./3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement/) |
+| 3842 | Toggle Light Bulbs | Easy | [View](./3842.%20Toggle%20Light%20Bulbs/) |
 | 3867 | Sum of GCD of Formed Pairs | Medium | [View](./3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs/) |
 | 3886 | Sum of Sortable Integers | Hard | [View](./3886.%20Sum%20of%20Sortable%20Integers/) |
 | 3947 | Maximum Number of Items From Sale II | Medium | [View](./3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/) |
