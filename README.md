@@ -62,7 +62,7 @@ Both indexes start small and expand naturally.
 | GCD | 5 | [View](#gcd) |
 | Geometry | 8 | [View](#geometry) |
 | Graph | 17 | [View](#graph) |
-| Graph Theory | 5 | [View](#graph-theory) |
+| Graph Theory | 6 | [View](#graph-theory) |
 | Greatest Common Divisor | 1 | [View](#greatest-common-divisor) |
 | Greedy | 60 | [View](#greedy) |
 | Hash Function | 1 | [View](#hash-function) |
@@ -238,6 +238,7 @@ Both indexes start small and expand naturally.
 | 1752 | Check if Array Is Sorted and Rotated | Easy | Array | [View](./1752.%20Check%20if%20Array%20Is%20Sorted%20and%20Rotated/) |
 | 1758 | Minimum Changes To Make Alternating Binary String | Easy | String / Greedy | [View](./1758.%20Minimum%20Changes%20To%20Make%20Alternating%20Binary%20String/) |
 | 1784 | Check if Binary String Has at Most One Segment of Ones | Easy | String | [View](./1784.%20Check%20if%20Binary%20String%20Has%20at%20Most%20One%20Segment%20of%20Ones/) |
+| 1791 | Find Center of Star Graph | Easy | Graph Theory | [View](./1791.%20Find%20Center%20of%20Star%20Graph/) |
 | 1807 | Evaluate the Bracket Pairs of a String | Medium | Array / Hash Table / String | [View](./1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/) |
 | 1833 | Maximum Ice Cream Bars | Medium | Array / Greedy / Counting / Sorting | [View](./1833.%20Maximum%20Ice%20Cream%20Bars/) |
 | 1840 | Maximum Building Height | Hard | Greedy / Math / Sorting | [View](./1840.%20Maximum%20Building%20Height/) |
@@ -1161,6 +1162,7 @@ Both indexes start small and expand naturally.
 ### Graph Theory
 | # | Title | Difficulty | Solution |
 ### Greatest Common Divisor
+| 1791 | Find Center of Star Graph | Easy | [View](./1791.%20Find%20Center%20of%20Star%20Graph/) |
 | 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | [View](./3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) |
 | 2097 | Valid Arrangement of Pairs | Hard | [View](./2097.%20Valid%20Arrangement%20of%20Pairs/) |
 | 1203 | Sort Items by Groups Respecting Dependencies | Hard | [View](./1203.%20Sort%20Items%20by%20Groups%20Respecting%20Dependencies/) |
