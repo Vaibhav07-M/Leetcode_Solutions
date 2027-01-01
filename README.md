@@ -37,7 +37,7 @@ Both indexes start small and expand naturally.
 | BFS | 24 | [View](#bfs) |
 | Binary Indexed Tree | 3 | [View](#binary-indexed-tree) |
 | Binary Lifting | 1 | [View](#binary-lifting) |
-| Binary Search | 30 | [View](#binary-search) |
+| Binary Search | 31 | [View](#binary-search) |
 | Binary Search Tree | 2 | [View](#binary-search-tree) |
 | Binary Tree | 9 | [View](#binary-tree) |
 | Bit Manipulation | 25 | [View](#bit-manipulation) |
@@ -71,6 +71,7 @@ Both indexes start small and expand naturally.
 | Hash Table | 56 | [View](#hash-table) |
 | Heap (Priority Queue) | 11 | [View](#heap-priority-queue) |
 | Inclusion-Exclusion | 1 | [View](#inclusion-exclusion) |
+| Interactive | 1 | [View](#interactive) |
 | Least Common Multiple | 1 | [View](#least-common-multiple) |
 | Inclusion-Exclusion Principle | 1 | [View](#inclusion-exclusion-principle) |
 | Li Chao Tree | 1 | [View](#li-chao-tree) |
@@ -131,6 +132,7 @@ Both indexes start small and expand naturally.
 | 153 | Find Minimum in Rotated Sorted Array | Medium | Array / Binary Search | [View](./153.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array/) |
 | 154 | Find Minimum in Rotated Sorted Array II | Hard | Array / Binary Search | [View](./154.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II/) |
 | 190 | Reverse Bits | Easy | Divide and Conquer / Bit Manipulation | [View](./190.%20Reverse%20Bits/) |
+| 278 | First Bad Version | Easy | Binary Search / Interactive | [View](./278.%20First%20Bad%20Version/) |
 | 301 | Remove Invalid Parentheses | Hard | String / Backtracking / BFS | [View](./301.%20Remove%20Invalid%20Parentheses/) |
 | 319 | Bulb Switcher | Medium | Math / Brainteaser | [View](./319.%20Bulb%20Switcher/) |
 | 396 | Rotate Function | Medium | Array / Math / Dynamic Programming | [View](./396.%20Rotate%20Function/) |
@@ -833,6 +835,7 @@ Both indexes start small and expand naturally.
 | 33 | Search in Rotated Sorted Array | Medium | [View](./33.%20Search%20in%20Rotated%20Sorted%20Array/) |
 | 153 | Find Minimum in Rotated Sorted Array | Medium | [View](./153.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array/) |
 | 154 | Find Minimum in Rotated Sorted Array II | Hard | [View](./154.%20Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II/) |
+| 278 | First Bad Version | Easy | [View](./278.%20First%20Bad%20Version/) |
 | 744 | Find Smallest Letter Greater Than Target | Easy | [View](./744.%20Find%20Smallest%20Letter%20Greater%20Than%20Target/) |
 | 1201 | Ugly Number III | Medium | [View](./1201.%20Ugly%20Number%20III/) |
 | 1292 | Maximum Side Length of a Square with Sum Less than or Equal to Threshold | Medium | [View](./1292.%20Maximum%20Side%20Length%20of%20a%20Square%20with%20Sum%20Less%20than%20or%20Equal%20to%20Threshold/) |
@@ -1338,6 +1341,11 @@ Both indexes start small and expand naturally.
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
 | 3312 | Sorted GCD Pair Queries | Hard | [View](./3312.%20Sorted%20GCD%20Pair%20Queries/) |
+### Interactive
+| # | Title | Difficulty | Solution |
+|---|--------|------------|---------|
+| 278 | First Bad Version | Easy | [View](./278.%20First%20Bad%20Version/) |
+
 ### Least Common Multiple
 | # | Title | Difficulty | Solution |
 |---|--------|------------|---------|
